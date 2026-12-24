@@ -1,0 +1,18 @@
+[package]
+name = "gta6-map-pad-hold"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["webp", "jpeg", "png"] }
+
+[lib]
+name = "gta6_map_pad_hold"
+crate-type = ["cdylib"]
+
+[profile.release]
+panic = "unwind"
+opt-level = "z"
+lto = true
+codegen-units = 1

@@ -1,0 +1,10 @@
+target/
+__pycache__/
+*.pyc
+progress.json
+sys_lang.txt
+clip.txt
+img_req.txt
+img_errors.log
+i_*.jpg
+*.tmp
