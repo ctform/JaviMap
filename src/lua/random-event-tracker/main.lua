@@ -371,8 +371,8 @@ LOC.EN = {
   ["到达图中标记的位置即可触发或拾取；具体条件以游戏内提示为准。"] = "Go to the marked spot to trigger or pick it up; follow in-game prompts.",
   ["「%s」类内容，全图共 %d 个点位"] = "Category %s: %d spots across the map",
   ["搜"] = "S",
-  ["打拼音选字，或首字母 / 英文 / Ctrl+V 粘贴"] = "Pinyin, initials, English or Ctrl+V",
-  ["按 F 搜索 · 支持拼音选字与粘贴中文"] = "Press F to search · pinyin & paste supported",
+  ["打拼音选字，或首字母 / 英文 / Ctrl+V 粘贴"] = "Type English keywords, or Ctrl+V to paste",
+  ["按 F 搜索 · 支持拼音选字与粘贴中文"] = "Press F to search · English & Ctrl+V supported",
   ["正在输入 · 实时筛选"] = "Typing · live results",
   ["←→ 换候选 · 1-5 / 空格上屏 · 回车完成输入 · Esc 取消"] = "←→ candidate · 1-5/Space commit · Enter done",
   ["Ctrl+V 粘贴中文 · 回车完成输入 · Esc 取消"] = "Ctrl+V paste · Enter done · Esc cancel",
@@ -382,9 +382,9 @@ LOC.EN = {
   ["找到 %d 条"] = "%d found",
   ["（只显示前 200 条，继续输入可缩小范围）"] = " (top 200 shown — refine search)",
   ["没有对应候选，回车按拼音/首字母搜索"] = "No candidates — press Enter to search",
-  ["输入拼音选字，或 Ctrl+V 粘贴中文"] = "Type pinyin, or Ctrl+V to paste Chinese",
+  ["输入拼音选字，或 Ctrl+V 粘贴中文"] = "Type English keywords, or Ctrl+V to paste",
   ["还没有搜索关键词"] = "No search keywords yet",
-  ["例：打 tejing 选 \"特警\"；Ctrl+V 粘贴中文；也可全拼/首字母/英文"] = "Try pinyin, initials or English; Ctrl+V to paste",
+  ["例：打 tejing 选 \"特警\"；Ctrl+V 粘贴中文；也可全拼/首字母/英文"] = "Try an English name or keyword; Ctrl+V to paste",
   ["没有符合条件的条目"] = "No matching entries",
   ["换个关键词或拼音再试。"] = "Try a different keyword.",
   ["左右键切换筛选看看。"] = "Use Left/Right to switch filter.",
@@ -1239,6 +1239,20 @@ local function search_text()
   return q
 end
 
+local function has_whole_word(text, term)
+  if text == "" or term == "" then return false end
+  local pos = 1
+  while true do
+    local p = string.find(text, term, pos, true)
+    if not p then return false end
+    local before_ch = p > 1 and string.sub(text, p - 1, p - 1) or " "
+    local after_ch = string.sub(text, p + #term, p + #term)
+    if (p + #term > #text) and not before_ch:match("[%w]") then return true end
+    if after_ch ~= "" and not before_ch:match("[%w]") and not after_ch:match("[%w]") then return true end
+    pos = p + 1
+  end
+end
+
 local function run_search()
   local q = string.lower(search_text())
   local terms = {}
@@ -1255,6 +1269,7 @@ local function run_search()
     return
   end
   local scored = {}
+  local en_mode = is_en()
   for _, t in ipairs(D.tasks) do
     local name = string.lower(t.name or "")
     local en = string.lower(t.en or "")
@@ -1282,42 +1297,98 @@ local function run_search()
     end
     if okall then
       local score = 0
-      for _, term in ipairs(terms) do
-        if string.sub(name, 1, #term) == term then score = score + 100
-        elseif string.find(name, term, 1, true) then score = score + 70 end
-        if string.find(en, term, 1, true) then score = score + 40 end
-        if string.find(gname, term, 1, true) then score = score + 30 end
-        if string.find(bname, term, 1, true) then score = score + 26 end
-        if string.find(area, term, 1, true) then score = score + 20 end
-        if string.find(desc, term, 1, true) then score = score + 10 end
-        if term:match("^[a-z0-9]+$") then
-          -- 全拼：前缀 > 包含；首字母分值低一些，避免单字母把无关条目顶上来
-          if nf ~= "" then
-            if string.sub(nf, 1, #term) == term then score = score + 88
-            elseif string.find(nf, term, 1, true) then score = score + 62 end
+      if en_mode then
+        -- 英文模式：标题命中只取标题档位分（不混描述/分类零头以免同名条目互相压位）；未命中标题才看分类/区域/正文
+        local g_en = string.lower((g.name_en and g.name_en ~= "") and g.name_en or "")
+        local b_en = string.lower((b.slug and LOC.BUCKET_EN[b.slug]) or "")
+        local ar_en = string.lower(t.area_en or "")
+        local d_en = nil
+        for _, term in ipairs(terms) do
+          local p_en = string.find(en, term, 1, true)
+          if p_en then
+            if en == term then
+              score = score + 240
+            elseif has_whole_word(en, term) then
+              score = score + 185
+            elseif string.sub(en, 1, #term) == term then
+              score = score + 140
+            else
+              local prev = p_en > 1 and string.sub(en, p_en - 1, p_en - 1) or " "
+              if not prev:match("[%w]") then score = score + 120 else score = score + 90 end
+            end
+          else
+            if g_en ~= "" and string.find(g_en, term, 1, true) then score = score + 22 end
+            if b_en ~= "" and string.find(b_en, term, 1, true) then score = score + 16 end
+            if ar_en ~= "" and string.find(ar_en, term, 1, true) then score = score + 16 end
+            if d_en == nil then d_en = string.lower(t.desc_en or "") end
+            if d_en ~= "" and string.find(d_en, term, 1, true) then score = score + 4 end
           end
-          if ni ~= "" then
-            if string.sub(ni, 1, #term) == term then score = score + 50
-            elseif string.find(ni, term, 1, true) then score = score + 32 end
+        end
+        -- 多词完整查询命中英文全名或全名前缀时额外加权（如 unique buck 直接排第一）
+        local full_q = q:match("^%s*(.-)%s*$") or q
+        if #terms > 1 and en ~= "" and full_q ~= "" then
+          if en == full_q then score = score + 400
+          elseif string.sub(en, 1, #full_q) == full_q then score = score + 90 end
+        end
+      else
+        for _, term in ipairs(terms) do
+          if string.sub(name, 1, #term) == term then score = score + 100
+          elseif string.find(name, term, 1, true) then score = score + 70 end
+          if string.find(en, term, 1, true) then score = score + 40 end
+          if string.find(gname, term, 1, true) then score = score + 30 end
+          if string.find(bname, term, 1, true) then score = score + 26 end
+          if string.find(area, term, 1, true) then score = score + 20 end
+          if string.find(desc, term, 1, true) then score = score + 10 end
+          if term:match("^[a-z0-9]+$") then
+            -- 全拼：前缀 > 包含；首字母分值低一些，避免单字母把无关条目顶上来
+            if nf ~= "" then
+              if string.sub(nf, 1, #term) == term then score = score + 88
+              elseif string.find(nf, term, 1, true) then score = score + 62 end
+            end
+            if ni ~= "" then
+              if string.sub(ni, 1, #term) == term then score = score + 50
+              elseif string.find(ni, term, 1, true) then score = score + 32 end
+            end
+            if gnf ~= "" and string.find(gnf, term, 1, true) then score = score + 28 end
+            if gni ~= "" and string.find(gni, term, 1, true) then score = score + 14 end
+            if bnf ~= "" and string.find(bnf, term, 1, true) then score = score + 24 end
+            if bni ~= "" and string.find(bni, term, 1, true) then score = score + 12 end
+            if af ~= "" and string.find(af, term, 1, true) then score = score + 18 end
+            if ai ~= "" and string.find(ai, term, 1, true) then score = score + 9 end
           end
-          if gnf ~= "" and string.find(gnf, term, 1, true) then score = score + 28 end
-          if gni ~= "" and string.find(gni, term, 1, true) then score = score + 14 end
-          if bnf ~= "" and string.find(bnf, term, 1, true) then score = score + 24 end
-          if bni ~= "" and string.find(bni, term, 1, true) then score = score + 12 end
-          if af ~= "" and string.find(af, term, 1, true) then score = score + 18 end
-          if ai ~= "" and string.find(ai, term, 1, true) then score = score + 9 end
         end
       end
       if S.done[t.id] then score = score - 5 end
-      scored[#scored + 1] = { score = score, t = t }
+      scored[#scored + 1] = { score = score, t = t, k = en_mode and en or name }
     end
   end
   table.sort(scored, function(a, b)
     if a.score ~= b.score then return a.score > b.score end
-    return (a.t.name or "") < (b.t.name or "")
+    if en_mode and #a.k ~= #b.k then return #a.k < #b.k end
+    return (a.k or "") < (b.k or "")
   end)
   local out = {}
-  for i = 1, math.min(200, #scored) do out[i] = scored[i].t end
+  if en_mode and #terms == 1 then
+    -- 单关键词英文结果：同名条目前排最多放 2 个位置，其余同名副本移到后面，避免一页全是同一个名字
+    local seen = {}
+    local tail = {}
+    for i = 1, #scored do
+      local item = scored[i]
+      local cnt = seen[item.k] or 0
+      if cnt < 2 then
+        seen[item.k] = cnt + 1
+        if #out < 200 then out[#out + 1] = item.t end
+      else
+        tail[#tail + 1] = item.t
+      end
+    end
+    for i = 1, #tail do
+      if #out >= 200 then break end
+      out[#out + 1] = tail[i]
+    end
+  else
+    for i = 1, math.min(200, #scored) do out[i] = scored[i].t end
+  end
   ui.search_items = out
   ui.search_trunc = #scored > 200
   if ui.view ~= "search" then ui.search_back_tab = ui.tab end
@@ -1920,6 +1991,14 @@ local function footer_hints()
     }
   elseif v == "search" then
     if ui.search_active then
+      if is_en() then
+        return {
+          { k = "A-Z/0-9", l = "输入" },
+          { p = A, k = "Enter", l = "完成输入" },
+          { p = B, k = "Esc", l = "取消" },
+          { k = "Ctrl+V", l = "粘贴中文", opt = true },
+        }
+      end
       return {
         { k = "字母/数字", l = "输入" },
         { k = "1-5/空格", l = "选字上屏" },
