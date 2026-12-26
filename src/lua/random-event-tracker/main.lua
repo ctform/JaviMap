@@ -230,6 +230,13 @@ local TAG_STYLE = {
   ["安保高"] = { 0xFF8A7A2A, C.RED }, ["安保中"] = { 0xFF954C2E, C.ORANGE }, ["安保低"] = { 0x7BE08A28, C.GREEN },
   ["哺乳"] = { 0x91DFEC24, C.TEAL }, ["爬行"] = { 0x7BE08A24, C.GREEN }, ["鸟类"] = { 0xFFFF7E24, C.LEMON },
   ["直接开"] = { 0x7BE08A28, C.GREEN }, ["已上锁"] = { 0xFF954C2E, C.ORANGE }, ["需克隆器"] = { 0xFF8A7A2A, C.RED },
+  ["固定车位"] = { 0x7BE08A28, C.GREEN }, ["刷街车型"] = { 0xFF954C2E, C.ORANGE },
+  ["任务专属"] = { 0xDB35BB38, 0xF0A8FFFF }, ["任务关联"] = { 0x3D5FCD45, C.TEAL },
+  ["6辆汽车序列"] = { 0x7BE08A28, C.GREEN }, ["追加摩托委托"] = { 0xFF954C2E, C.ORANGE },
+  ["不羁零件"] = { 0x91DFEC24, C.TEAL }, ["利雅塔零件"] = { 0x7BE08A28, C.GREEN },
+  ["曼巴零件"] = { 0xFF954C2E, C.ORANGE }, ["组装零件"] = { 0xDB35BB38, 0xF0A8FFFF },
+  ["扫10个解锁"] = { 0x91DFEC24, C.TEAL }, ["1010委托"] = { 0x91DFEC24, C.TEAL },
+  ["提前获取法"] = { 0x7BE08A28, C.GREEN }, ["收藏自用参考"] = { 0x3D5FCD45, C.TEAL },
 }
 local function tag_colors(tag)
   local st = TAG_STYLE[tag]
@@ -454,7 +461,21 @@ LOC.TAG_EN = {
   ["鸟类"] = "Bird",
   ["直接开"] = "Direct Drive",
   ["已上锁"] = "Locked",
-  ["需克隆器"] = "Key Cloner"
+  ["需克隆器"] = "Key Cloner",
+  ["固定车位"] = "Fixed Spot",
+  ["刷街车型"] = "Street Spawn",
+  ["任务专属"] = "Mission Car",
+  ["任务关联"] = "Bonus / Side Car",
+  ["6辆汽车序列"] = "6-Car Chain",
+  ["追加摩托委托"] = "Bonus Bike Job",
+  ["不羁零件"] = "Transgressor Part",
+  ["利雅塔零件"] = "Riata Part",
+  ["曼巴零件"] = "Mamba Part",
+  ["组装零件"] = "Kit Car Part",
+  ["扫10个解锁"] = "Scan 10",
+  ["1010委托"] = "1010 Contract",
+  ["提前获取法"] = "Early Spawn Trick",
+  ["收藏自用参考"] = "Collector Variant"
 }
 
 LOC.GROUP_EN = {
@@ -1768,18 +1789,23 @@ local function move_action(dir)
     local gs = D.bucket_groups[ui.bucket_slug] or {}
     local n = #gs
     if n == 0 then return end
-    if dir == "up" then ui.bucket_focus = math.max(1, ui.bucket_focus - 1)
-    elseif dir == "down" then ui.bucket_focus = math.min(n, ui.bucket_focus + 1)
+    if dir == "up" then
+      ui.bucket_focus = (ui.bucket_focus <= 1) and n or (ui.bucket_focus - 1)
+    elseif dir == "down" then
+      ui.bucket_focus = (ui.bucket_focus >= n) and 1 or (ui.bucket_focus + 1)
     elseif dir == "left" then ui.bucket_focus = math.max(1, ui.bucket_focus - 5)
     elseif dir == "right" then ui.bucket_focus = math.min(n, ui.bucket_focus + 5) end
+    if ui.bucket_focus < ui.bucket_scroll then ui.bucket_scroll = ui.bucket_focus end
+    if ui.bucket_focus >= ui.bucket_scroll + 10 then ui.bucket_scroll = ui.bucket_focus - 9 end
+    if ui.bucket_scroll < 1 then ui.bucket_scroll = 1 end
   elseif v == "list" or v == "search" then
     local items = current_list()
     local n = #items
     if n == 0 then return end
     if dir == "up" then
-      ui.list_focus = math.max(1, ui.list_focus - 1)
+      ui.list_focus = (ui.list_focus <= 1) and n or (ui.list_focus - 1)
     elseif dir == "down" then
-      ui.list_focus = math.min(n, ui.list_focus + 1)
+      ui.list_focus = (ui.list_focus >= n) and 1 or (ui.list_focus + 1)
     elseif (dir == "left" or dir == "right") and v == "list" then
       local cur = items[ui.list_focus]
       local step = dir == "left" and -1 or 1
@@ -2778,9 +2804,11 @@ local a_down_ticks = nil
 local a_long = false
 local a_view = nil
 local a_swallow = false
--- 右摇杆滚动状态：rs_dir 为 -1 上 / 1 下 / 0 回中
+-- 右摇杆滚动状态：rs_dir 为 -1 上 / 1 下 / 0 回中；左摇杆同理用 ls_dir
 local rs_dir = 0
 local rs_next = 0
+local ls_dir = 0
+local ls_next = 0
 local RS_ON, RS_OFF = 0.58, 0.35
 local RS_DELAY_MS, RS_REPEAT_MS = 380, 85
 local RS_TRIGGER_ON = 0.5
@@ -2891,7 +2919,32 @@ local function open_panel()
   ui.layout_logged = false
   ui.search_active = false
   ime_clear_comp()
+  ls_dir = 0
+  ls_next = 0
   restore_ui()
+  -- 重开定位：设过目的地（或上次选过条目）时，直接进该条目所在列表页并选中它，不回到主界面
+  local jump_t = (S.active and D.byid[S.active]) or (S.last_selected and D.byid[S.last_selected]) or nil
+  if jump_t and jump_t.gi and D.groups[jump_t.gi] then
+    local g = D.groups[jump_t.gi]
+    ui.group_slug = g.slug
+    ui.tab = g.bucket
+    ui.bucket_slug = g.bucket
+    local gs = D.bucket_groups[g.bucket] or {}
+    ui.prev_bucket_focus = 1
+    for bi, bslug in ipairs(gs) do if bslug == g.slug then ui.prev_bucket_focus = bi; break end end
+    ui.list_origin = (#gs > 1) and "bucket" or "tab"
+    ui.view = "list"
+    ui.list_filter = 1
+    ui.confirm = nil
+    local arr = current_list()
+    for idx, it in ipairs(arr) do
+      if it.id == jump_t.id then
+        ui.list_focus = idx
+        ui.list_scroll = math.max(1, idx - 4)
+        break
+      end
+    end
+  end
   pcall(vh.perf, "reset")
   emit_panel_open(true)
   vh.log("panel open (" .. tostring(ui.view) .. ")")
@@ -2913,6 +2966,8 @@ local function close_panel(reason)
   a_swallow = false
   rs_dir = 0
   rs_next = 0
+  ls_dir = 0
+  ls_next = 0
   emit_panel_open(false)
   local okp, avg, most = pcall(vh.perf)
   if okp and type(avg) == "number" then
@@ -2987,6 +3042,7 @@ local function handle_pad(pad)
   if ui.gate then
     if not pad_any(pad) then ui.gate = false end
     rs_dir = 0
+    ls_dir = 0
     return
   end
   if not pad then return end
@@ -3030,6 +3086,28 @@ local function handle_pad(pad)
   elseif now >= rs_next then
     rs_next = now + RS_REPEAT_MS
     move_action(rdir < 0 and "up" or "down")
+  end
+  -- 左摇杆上下：与右摇杆同逻辑（推一下一格，按住连滚，带迟滞）
+  local ly = pad.ly or 0
+  local ldir = 0
+  if ls_dir == -1 then
+    if ly > RS_OFF then ldir = -1 end
+  elseif ls_dir == 1 then
+    if ly < -RS_OFF then ldir = 1 end
+  elseif ly > RS_ON then
+    ldir = -1
+  elseif ly < -RS_ON then
+    ldir = 1
+  end
+  if ldir == 0 then
+    ls_dir = 0
+  elseif ldir ~= ls_dir then
+    ls_dir = ldir
+    ls_next = now + RS_DELAY_MS
+    move_action(ldir < 0 and "up" or "down")
+  elseif now >= ls_next then
+    ls_next = now + RS_REPEAT_MS
+    move_action(ldir < 0 and "up" or "down")
   end
   if pad.b and not pr.b then
     if back_action() == "close" then close_panel("b") end

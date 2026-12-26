@@ -773,13 +773,14 @@ def protect_codes_and_tokens(s):
     slots = {}
 
     def put(val):
-        key = f"ZZQ{len(slots)}Z"
+        key = "\x00" + str(len(slots)) + "\x00"
         slots[key] = val
         return key
 
     s = re.sub(r"https?://\S+", lambda m: put(m.group(0)), s)
-    # protect caliber strings like .50 Magnum / 12-Gauge / 7.62x39MM / 9MM
-    s = re.sub(r"\.?\d+(?:\.\d+)?(?:x\d+(?:\.\d+)?)?\s*(?:-Gauge|Magnum|MM|mm)", lambda m: put(m.group(0)), s)
+    # Protect caliber strings comprehensively BEFORE model codes (.50 Magnum, .45 Cal, 12-Gauge, 7.62x39MM, 40mm Grenade, .22 LR etc.)
+    s = re.sub(r"\.?\d+(?:\.\d+)?(?:\s*[x×]\s*\d+(?:\.\d+)?)?\s*(?:-Gauge|Magnum|MM|mm|Cal|LR|BFG|Grenade|Rocket)", lambda m: put(m.group(0)), s)
+    s = re.sub(r"\b\d{2}mm\b\s*(?:Grenade|Rocket)?", lambda m: put(m.group(0)), s)
     # protect weapon/vehicle model codes containing letters+digits
     s = re.sub(r"\b[A-Z]{1,6}-?\d+[A-Z]*(?:\s\d+)?\b", lambda m: put(m.group(0)), s)
     # protect "GTA IV" -> "《侠盗猎车手IV》" style handled before; protect standalone GTA version roman
@@ -792,9 +793,9 @@ def protect_codes_and_tokens(s):
 
 
 def restore_slots(s, slots):
-    # restore repeatedly since placeholders don't nest here
-    for key, val in slots.items():
-        s = s.replace(key, val)
+    for key in sorted(slots.keys(), key=len, reverse=True):
+        s = s.replace(key, slots[key])
+    assert "\x00" not in s, f"unrestored slot in {s[:80]!r}"
     return s
 
 
@@ -980,6 +981,11 @@ def main():
                 txt = txt.replace("「Clonin' Keys, Makin' Gs」", "「克隆钥匙，大赚一笔」")
                 txt = txt.replace("Souvenir & Swimwear", "纪念品与泳装店")
                 g[field] = clean_zh_text(txt)
+
+    for t in tasks_doc["tasks"]:
+        for f in ("name_zh", "area_zh", "desc_zh", "trig_zh", "note"):
+            v = t.get(f) or ""
+            assert "ZZQ" not in v and "\x00" not in v, f"placeholder leak in {t['id']} {f}: {v[:80]}"
 
     (DATA / "tasks.json").write_text(json.dumps(tasks_doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (DATA / "guides_zh.json").write_text(json.dumps(guides, ensure_ascii=False, indent=2), encoding="utf-8")

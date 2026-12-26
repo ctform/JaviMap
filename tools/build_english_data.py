@@ -63,14 +63,14 @@ GROUP_EN = {
     "waink-sculpture": "Waink Sculptures",
     "kitty-litter-lab": "Kitty Litter Labs",
     "card-delights": "Cards · Delights",
-    "noflusher-tag": "No Flusher Tags",
-    "wyman-car": "Wyman's Car Parts",
+    "noflusher-tag": "NoFlushers Codes",
+    "wyman-car": "Wyman's Project Parts",
     "other-animal": "Other Animals",
     "card-backyard-wrestling": "Cards · Backyard Wrestling",
     "unique-animal": "Unique Animals",
     "book-swap": "Book Swaps",
     "playlist": "Unique Playlists",
-    "mural": "Murals",
+    "mural": "1010 Murals",
     "peewee-billboard": "Peewee Billboards",
     "standout-vehicle": "Standout Vehicles",
     "under-the-bridge": "Under the Bridges",
@@ -130,9 +130,9 @@ SPECIAL_GUIDES = {
         "tip_en": "For hairstyle/outfit unlock magazines, see Magazine Styles in Collectibles instead.",
     },
     "vehicle-request-randy": {
-        "intro_en": "Randy's vehicle wishlist deliveries (17 target vehicles; 12 fixed spawn locations tracked here plus delivery points and rewards).",
-        "how_en": "Deliver matching vehicles to Randy's delivery spot as described in Background. Some vehicles require a Key Cloner or specific spawn conditions; follow each entry's Background text.",
-        "tip_en": "You can deliver duplicates for repeat cash once the first bonus is claimed; the checklist tracks each spot so you know which cars you have already found.",
+        "intro_en": "Randy's 17-car export wish list (unlocks in Chapter 3 after 'Clonin' Keys, Makin' Gs'): 8 cars at fixed parking spots + 8 street-spawn models (any one you find counts) + the final Truffade Thrax from its own mission. Listed by Fixed Spot / Street Spawn / Mission Car, plus 3 bonus side-mission cars at the end (not part of the 17). Deliver to Leonida Auto World in Balsero; Randy has a daily buying budget. Reward for completing the list: a custom Pegassi Tempesta.",
+        "how_en": "Fixed Spot: go to the garage/lot after Randy calls for that car. Street Spawn: not parked at one exact point — follow the waypoint to a known spawn area and drive around neighboring blocks (all official coordinates are listed in Background), or save/reload. Mission Car (Thrax): only spawns on Dalton Island during its mission after you deliver every other wish-list car and Randy calls you. A Key Cloner is needed for most cars.",
+        "tip_en": "Mark done per model: deliver one copy of a street-spawn model and check it off. The 'Bonus / Side Car' tagged items (Zorrusso opening mission, Mamba GT '64 side mission) are NOT part of the 17 — don't grind them to fill the list.",
     },
     "vehicle-request-moses": {
         "intro_en": "Moses's vehicle request deliveries.",
@@ -363,6 +363,26 @@ def main():
         slug = g["slug"]
         base = SPECIAL_GUIDES.get(slug) or default_guide(slug, GROUP_EN[slug])
         u_en[slug] = base
+    u_en["vehicle-request-moses"] = {
+        "intro_en": "Moses's vehicle-stealing jobs (unlocks in Chapter 2; meet Moses in Chapter 1). His base job 'Steal Vehicles for Moses' asks for 6 cars one by one in a fixed order via text message (~$18,610 total plus condition bonus). A 7th location on the map is a follow-up motorcycle request (Western Nightblade) that unlocks after main mission 'Afternoon Delight'.",
+        "how_en": "Check Moses's texts to see which car he wants next — cars usually spawn only after he mentions them. Find the listed car (some garages use keypad code 2727, or require knocking out a guard / distracting a dog) and deliver it as instructed. Save/reload or try later if a car hasn't spawned yet.",
+        "tip_en": "Finishing his chain unlocks the reward car 'Moses' Sultan' (in our Standout Vehicles category at (-6433, 3276) south of Moses's garage; search 'Moses' to find it). From Chapter 1 onward, cars without trackers can also be registered with him.",
+    }
+    u_en["wyman-car"] = {
+        "intro_en": "ULTIMATE EDITION ONLY: Wyman's restoration parts hunt. These 15 points are PARTS pickups, NOT drivable cars! Wyman restores 4 classic cars in order: '67 Transgressor (3 parts), '70 Riata (3 parts), '64 Mamba GT (4 parts), Reynolds Kit Car (5 parts).",
+        "how_en": "Start 'Help Wyman' by picking up Wyman's '67 Dominator Buggy at Paradise Garage in Watson Bay. Wyman asks for parts car-by-car in order. Each part has several spawn locations — you only need the required number of parts, not every marked spot. Some containers require the Chapter 3 Cut-Off Tool.",
+        "tip_en": "Restored cars are at Wyman's scrapyard in Capri and are listed in our Standout Vehicles category (Axanthic Transgressor, Survivor Riata, Endurance Mamba GT, Reynolds Revival Kit Car — search their names to set a waypoint). Completing the chain rewards the finished cars and Wyman's buggy.",
+    }
+    u_en["noflusher-tag"] = {
+        "intro_en": "NoFlushers secret markers (QR posters and a few ground chalk marks). Scanning them is required to unlock a special Thrax on Starfish Island.",
+        "how_en": "Scan the QR code or chalk mark with your phone's AI-sukui scanner. There are 15 markers across the map, but you ONLY need to scan ANY 10 of them to start the task — after 10, remaining markers can no longer be scanned (expected).",
+        "tip_en": "Once 10 are scanned, go to the mansion garage on Starfish Island for the 'Truffade Andrew Node's Thrax' (listed in Standout Vehicles at (826, 428)).",
+    }
+    u_en["mural"] = {
+        "intro_en": "1010 Mural photo contract (5 large street murals). Completing all 5 gives you the code 1010 to unlock a garage holding the hidden '1010 Cheetah'.",
+        "how_en": "First accept the 1010 mural contract from @1010's Snapmatic post in early Chapter 3. Then go to each marker (it marks where you STAND to photograph, often on the ground or a neighboring roof) and take a photo with the phone's regular Camera — NOT AI-sukui scan.",
+        "tip_en": "After all 5 photos, use code 1010 at the warehouse garage in Salton (same spot as '1010 Cheetah' in Standout Vehicles at (-1410, -1277)) to claim the car.",
+    }
 
     zh_area_map = json.loads((DATA / "labels_zh.json").read_text(encoding="utf-8"))
     en_area_rev = {v: k for k, v in zh_area_map.items()}
