@@ -1,7 +1,7 @@
 # JaviMap — GTA6 内置地图 (GTA6 Built-in Map Assistant)
 
 An in-game interactive map & checklist overlay for **GTA6 PC Story Mode (offline single-player only)** on **ViceHook 0.31.0+** (LMB / larp / VODKA style mod environments).
-Built with a Lua overlay + a self-contained Rust `.asi` helper plugin (static CRT, no Python, no external downloader `.exe`, no VC++ runtime install required).
+Built with a Lua overlay and a Rust `.asi` helper plugin. VODKA uses the accompanying `javimap-raw-reader.exe` for mouse input. Both are built from the included Rust source.
 
 > **ONLY for offline Story Mode. NEVER use in GTA Online / multiplayer.**
 
@@ -56,7 +56,7 @@ Known limits: controller `START` is not interceptable by the framework and opens
 ## Compatibility & Runtime
 
 - Requires **ViceHook ≥ 0.31.0**. Built and tested on **0.31.0**.
-- Rust plugin statically links CRT (`+crt-static`); imports only Windows system DLLs. No Python or external `.exe` required.
+- For VODKA, keep `javimap-raw-reader.exe` beside `gta6-map-pad-hold.asi`. See [my VODKA input notes](docs/vodka-mouse-input.md) for installation, limitations and testing.
 - Menu folder `mods/scripts/random-event-tracker` and task IDs are stable across versions so existing `progress.json` is preserved on upgrades.
 
 ## Source Layout / 目录结构
