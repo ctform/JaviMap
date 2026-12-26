@@ -60,6 +60,7 @@ extern "system" {
     fn GetClipboardSequenceNumber() -> u32;
 }
 
+pub(crate) static GENERATION: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
 pub(crate) static OPEN: AtomicBool = AtomicBool::new(false);
 static FAIL_LOGGED: AtomicBool = AtomicBool::new(false);
 static REGISTERED: AtomicBool = AtomicBool::new(false);
@@ -70,6 +71,9 @@ static RAW_MOUSE_STARTED: AtomicBool = AtomicBool::new(false);
 
 mod img;
 mod raw_mouse;
+mod raw_filter;
+mod raw_relay;
+mod vodka_keys;
 
 const EVENT_NAME: &[u8] = b"gta6map:panel\0";
 const OWNER_NAME: &[u8] = b"gta6-map-panel\0";
@@ -263,13 +267,27 @@ unsafe fn script_main_impl() {
     
     if !RAW_MOUSE_STARTED.swap(true, Ordering::AcqRel) {
         let gm_p = proc(vh, "getMouseState") as usize;
-        raw_mouse::start(gm_p, emit_ptr, log as usize);
+        if raw_filter::is_vodka() {
+            raw_relay::start(gm_p, emit_ptr, log as usize);
+        } else {
+            raw_mouse::start(gm_p, emit_ptr, log as usize);
+        }
     }
     let mut was = false;
+    let filter_count = if raw_filter::is_vodka() { raw_filter::install() } else { 0 };
+    if raw_filter::is_vodka() {
+        log_line(Some(log), &format!("JaviMap raw filter: installed {} VODKA imports", filter_count));
+    }
+    let mut filter_log_at = std::time::Instant::now();
     let mut clip_synced = false;
     let mut clip_seq = 0u32;
     loop {
         let open = OPEN.load(Ordering::Relaxed);
+        if filter_count > 0 && open && filter_log_at.elapsed() >= std::time::Duration::from_secs(2) {
+            let (reports, motion) = raw_filter::take_counts();
+            log_line(Some(log), &format!("JaviMap raw filter: {} reports, {} motion reports blocked", reports, motion));
+            filter_log_at = std::time::Instant::now();
+        }
         if open {
             // 鼠标完整隔离：点击、滚轮与视角移动都不进游戏（鼠标坐标由 raw_mouse 线程独立采集）
             if let Some(block) = block_input {
@@ -294,6 +312,9 @@ unsafe fn script_main_impl() {
         if open != was {
             was = open;
             if open {
+                if raw_filter::is_vodka() && !vodka_keys::release_cursor() {
+                    log_line(Some(log), "JaviMap: VODKA cursor state unavailable or F6 could not be sent");
+                }
                 log_line(Some(log), "gta6-map-pad-hold: panel hold ON (pad except START + mouse isolated)");
             } else {
                 log_line(Some(log), "gta6-map-pad-hold: panel hold OFF");
@@ -301,6 +322,14 @@ unsafe fn script_main_impl() {
         }
         wait(0);
     }
+}
+
+unsafe extern "C" fn on_unload() {
+    OPEN.store(false, Ordering::Release);
+    raw_filter::READER_READY.store(false, Ordering::Release);
+    RAW_MOUSE_STARTED.store(false, Ordering::Release);
+    REGISTERED.store(false, Ordering::Release);
+    GENERATION.fetch_add(1, Ordering::AcqRel);
 }
 
 unsafe extern "system" fn script_main() {
@@ -324,6 +353,9 @@ unsafe fn try_register(vh: Hmodule) -> bool {
     if hold.is_null() || wait.is_null() || log.is_null() || sub_p.is_null() || reg_p.is_null() {
         return false;
     }
+    if raw_filter::is_vodka() && proc(vh, "unloadHandlerRegister").is_null() {
+        return false;
+    }
     if REGISTERED.swap(true, Ordering::AcqRel) {
         return true;
     }
@@ -337,6 +369,11 @@ unsafe fn try_register(vh: Hmodule) -> bool {
             log_line(Some(log_fn), "gta6-map-pad-hold: eventSubscribe failed");
         }
         return false;
+    }
+    if raw_filter::is_vodka() {
+        let unload = proc(vh, "unloadHandlerRegister");
+        let register_unload: unsafe extern "C" fn(Hmodule, unsafe extern "C" fn()) = std::mem::transmute(unload);
+        register_unload(module, on_unload);
     }
     reg(module, script_main);
     log_line(Some(log_fn), "gta6-map-pad-hold: registered, waiting for gta6map:panel");
