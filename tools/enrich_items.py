@@ -238,7 +238,10 @@ def main():
             mt = re.search(r"(全天都会出现|仅[^在]{0,20}出现|[0-9]{1,2}[:：][0-9]{2}[^在]{0,30}出现|白天[^。]{0,20}|晚上[^。]{0,20}|夜间[^。]{0,20})", txt)
             if mt:
                 time_part = mt.group(1)
+            # 2026-12-26: 去除 <li> 前两行拼接时混入的时段词，避免「全天都会出现：全天都会出现」重复
+            time_kws = r"(全天都会出现|仅[^在·]{0,16}出现|白天都会出现|晚上都会出现)"
             zone_label = " ".join(lines[:2]).replace("· ", " · ")
+            zone_label = re.sub(time_kws, "", zone_label).strip(" ·：:")
             zone_time[mid] = (zone_label, time_part)
         species_info[slug] = {"name_zh": nm_zh, "en": en_name, "gdesc": gd, "basic": basic, "cond": cond, "img": f"https://gta6map.io/images/animal/{slug}.webp"}
         en_to_species.setdefault(en_name.lower(), slug)
@@ -279,7 +282,18 @@ def main():
         t["tag_zh"] = "哺乳" if "哺乳" in atype else ("爬行" if "爬" in atype else ("鸟类" if "鸟" in atype else ""))
         stats["animal_enriched"] += 1
 
-    # ---- 3b. 杂志 122 个刷新点：封面图 + 官方名；位置描述只给页面本身收录的点 ----
+    # 2026-12-26 词条补全：稀有动物 Mosaic Mottled Duck（原站新分类为稀有动物但暂无独立物种页）补中文名、鸟类标签与出没提示
+    for t in tasks:
+        if t["group"] == "rare-animal" and (t.get("name_en") or "").strip().lower() == "mosaic mottled duck" and not t.get("desc_zh"):
+            t["name_zh"] = "花斑麻斑鸭"
+            t["desc_zh"] = "Mosaic Mottled Duck（花斑麻斑鸭）：雷奥奈达湿地一带出现的稀有花色斑鸭，是麻斑鸭的特殊花色个体。原站把它归入稀有动物，但尚未提供单独的物种详情页。\n建议靠近水域或沼泽岸边步行观察，使用低威力武器或 Snapmatic 相机记录，避免开枪惊飞。"
+            t["tag_zh"] = "鸟类"
+            if not t.get("trig_zh"):
+                t["trig_zh"] = "在标记水域附近出没，可能不每次都在；大雨天建议避开，找不到就睡觉跳天或稍后再来。"
+            t["photo_override"] = "https://gta6map.io/images/map-thumb/fqhf2t5y.webp"
+            stats["animal_fallback_enriched"] = stats.get("animal_fallback_enriched", 0) + 1
+
+    # ---- 3b. 杂志刷新点：封面图 + 官方名；位置描述只给页面本身收录的点 ----
     ms_html = (RAW / "zh_pages" / "magazine.html").read_text(encoding="utf-8")
     mag_by_en = {}
     mag_by_pid = {}
@@ -288,10 +302,11 @@ def main():
         chunk = ms_html[m.start():ms_html.find("</li>", m.start())]
         en = re.search(r'<p[^>]*lang="en"[^>]*>(.*?)</p>', chunk, re.S)
         h3 = re.search(r"<h3[^>]*>(.*?)</h3>", chunk, re.S)
-        p = re.search(r'whitespace-pre-line[^"]*"[^>]*>(.*?)</p>', chunk, re.S)
+        p = re.search(r'<p class="[^"]*lc-desc[^"]*"[^>]*>(.*?)</p>', chunk, re.S) or \
+            re.search(r'whitespace-pre-line[^"]*"[^>]*>(.*?)</p>', chunk, re.S)
         im = re.search(r'src="(/images/[^"]+)"', chunk)
-        if en:
-            en_nm = html.unescape(en.group(1)).strip()
+        en_nm = html.unescape(en.group(1)).strip() if en else (live.get(iid, {}).get("name") or "").strip()
+        if en_nm:
             rec = {
                 "name_zh": clean(h3.group(1)) if h3 else en_nm,
                 "desc": clean(p.group(1)) if p else "",
@@ -400,8 +415,9 @@ def main():
         chunk = cl_html[m.start():cl_html.find("</li>", m.start())]
         h3 = re.search(r"<h3[^>]*>(.*?)</h3>", chunk, re.S)
         en = re.search(r'<p[^>]*lang="en"[^>]*>(.*?)</p>', chunk, re.S)
-        p = re.search(r'whitespace-pre-line[^"]*"[^>]*>(.*?)</p>', chunk, re.S)
-        im = re.search(r'src="(https://img\.gta6map\.io/shot-[^"]+)"', chunk)
+        p = re.search(r'<p class="[^"]*lc-desc[^"]*"[^>]*>(.*?)</p>', chunk, re.S) or \
+            re.search(r'whitespace-pre-line[^"]*"[^>]*>(.*?)</p>', chunk, re.S)
+        im = re.search(r'src="(https://img\.gta6map\.io/[^"]+)"', chunk)
         area_m = re.search(r"地区</dt>\s*<dd[^>]*>(.*?)</dd>", chunk, re.S)
         shop_by_id[iid] = {
             "name": clean(h3.group(1)) if h3 else "",
@@ -521,7 +537,8 @@ def main():
         gi = guides.get(s, {}).get("intro_zh", "")
         if gi and "安保高" not in gi:
             guides[s]["intro_zh"] = gi + "列表已按安保强度标签排序：安保高 → 安保中 → 安保低，同安保级别挨在一起。"
-    guides["magazine"]["intro_zh"] = "122 个杂志刷新点已按杂志系列归在一起：同一本杂志的不同期号挨着排（按期号从小到大），同一期的多个刷新点也按（1/n）顺序紧挨着，配图为对应期杂志封面。"
+    mag_total = cnt_by_g.get("magazine", 0)
+    guides["magazine"]["intro_zh"] = f"{mag_total} 个杂志刷新点已按杂志系列归在一起：同一本杂志的不同期号挨着排（按期号从小到大），同一期的多个刷新点也按（1/n）顺序紧挨着，配图为对应期杂志封面。"
 
     guides["souvenir-swimwear"] = {
         "slug": "souvenir-swimwear",

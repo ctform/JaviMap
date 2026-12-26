@@ -2561,9 +2561,9 @@ local function draw_list(is_search)
     local guide = D.guides[g.slug] or {}
     local desc = ""
     if is_en() then
-      desc = (t.desc_en and t.desc_en ~= "") and t.desc_en or (LOC.gfield(guide, "intro") ~= "" and LOC.gfield(guide, "intro") or generic_group_intro(t.gi))
+      desc = (t.desc_en and t.desc_en ~= "") and t.desc_en or generic_group_intro(t.gi)
     else
-      desc = (t.desc and t.desc ~= "") and t.desc or ((LOC.gfield(guide, "intro") ~= "") and LOC.gfield(guide, "intro") or generic_group_intro(t.gi))
+      desc = (t.desc and t.desc ~= "") and t.desc or generic_group_intro(t.gi)
     end
     local how = LOC.gfield(guide, "how")
     local trigger = is_en() and ((how ~= "") and how or T("到达图中标记的位置即可触发或拾取；具体条件以游戏内提示为准。"))

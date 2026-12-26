@@ -90,6 +90,7 @@ GROUP_EN = {
     "meditation": "Meditation Spots",
     "vehicle-request-moses": "Moses's Vehicle Requests",
     "golf": "Golf Courses",
+    "hidden-package": "Hidden Packages",
 }
 
 SPECIAL_GUIDES = {
@@ -153,6 +154,11 @@ SPECIAL_GUIDES = {
         "how_en": "Break into or threaten the target store and grab the register/vault loot, then lose the cops. Security tag shows expected resistance.",
         "tip_en": "Smash & grab jobs have a short escape timer once started — park a fast getaway car facing the street before going in.",
     },
+    "hidden-package": {
+        "intro_en": "Hidden Packages: stashes of cash and supplies hidden in fixed indoor spots (cash boxes, lockboxes, fireplaces, crypts). Not counted toward game completion, but always worth a visit.",
+        "how_en": "Go inside the marked building and look for the black cash box or container at the exact spot described in Background (room, floor, furniture). Check Background for shelf/floor hints when a stash isn't in plain sight.",
+        "tip_en": "Several stashes respawn their supplies if you leave the area and come back later, though loot contents can be random.",
+    },
 }
 
 
@@ -208,7 +214,7 @@ def main():
             end = s.find("</li>", m.start())
             chunk = s[m.start():end if end > 0 else len(s)]
             h = re.search(r"<h3[^>]*>(.*?)</h3>", chunk, re.S)
-            de = re.search(r'<p class="[^"]*whitespace-pre-line[^"]*"[^>]*>"?>(.*?)</p>', chunk, re.S)
+            de = re.search(r'<p class="[^"]*lc-desc[^"]*"[^>]*>(.*?)</p>', chunk, re.S)
             if not de:
                 de = re.search(r'whitespace-pre-line[^"]*"[^>]*>(.*?)</p>', chunk, re.S)
             if de:
@@ -235,10 +241,17 @@ def main():
         es = fp.read_text(encoding="utf-8", errors="replace")
         for m in re.finditer(r'<li id="([a-z0-9]+)"', es):
             iid = m.group(1)
-            if iid not in zh_label_idx:
-                continue
             end = es.find("</li>", m.start())
             chunk = es[m.start():end if end > 0 else len(es)]
+            # Prefer new <span class="lc-area"> label directly (no dt-index alignment needed)
+            am = re.search(r'<span class="lc-area"[^>]*>(.*?)</span>', chunk, re.S)
+            if am:
+                area_txt = clean(re.sub(r"Show on map.*", "", am.group(1))).strip()
+                if area_txt:
+                    en_area_by_mid[iid] = area_txt
+                    continue
+            if iid not in zh_label_idx:
+                continue
             dds = [clean(d) for d in re.findall(r"<dd[^>]*>(.*?)</dd>", chunk, re.S)]
             k = zh_label_idx[iid]
             if k < len(dds) and dds[k]:
@@ -327,9 +340,20 @@ def main():
             de = page_desc.get(mid, "")
             if de:
                 hits_page += 1
+        extra_en = (t.get("_extra_desc_en") or "").strip()
+        if extra_en:
+            # For consolidated random events without official page text, append extra summary cleanly
+            if de:
+                if extra_en not in de:
+                    de = de + extra_en
+            else:
+                de = extra_en
         if not de:
             if grp == "style-magazine":
                 de = f"Style magazine unlocking: {t.get('name_en') or t['name_zh']}. Open the phone's AI-sukui camera and scan the magazine at this marked spot to unlock the style."
+            elif grp == "random-event":
+                # Never leave random-event EN background blank (avoid falling back to generic category blurb)
+                de = f"{t.get('name_en') or 'Random event'} — random street encounter in Leonida. Check the Trigger section for spawn rules and drive through the area to find it."
             hits_empty += 1
         t_desc_en[tid] = de
         # per-task English area

@@ -38,6 +38,8 @@ def main():
     # 每次导出前按 tools/build_triggers.py 重新写入逐条触发条件与分类级触发方式
     import build_triggers
     build_triggers.main()
+    import zh_localize
+    zh_localize.main()
     d = json.loads((DATA / "tasks.json").read_text(encoding="utf-8"))
     guides = json.loads((DATA / "guides_zh.json").read_text(encoding="utf-8"))
     buckets = d.get("buckets", [])

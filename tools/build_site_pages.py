@@ -49,9 +49,15 @@ def main():
             chunk = s[start:end if end > 0 else len(s)]
             h = re.search(r"<h3[^>]*>(.*?)</h3>", chunk, re.S)
             en = re.search(r'<p lang="en"[^>]*>(.*?)</p>', chunk, re.S)
-            de = re.search(r'<p class="[^"]*whitespace-pre-line[^"]*"[^>]*>(.*?)</p>', chunk, re.S)
+            de = re.search(r'<p class="[^"]*lc-desc[^"]*"[^>]*>(.*?)</p>', chunk, re.S) or \
+                re.search(r'<p class="[^"]*whitespace-pre-line[^"]*"[^>]*>(.*?)</p>', chunk, re.S)
             labels = {clean(a): clean(b) for a, b in
-                      re.findall(r"<dt[^>]*>(.*?)</dt><dd[^>]*>(.*?)</dd>", chunk, re.S)}
+                      re.findall(r"<dt[^>]*>(.*?)</dt>\s*<dd[^>]*>(.*?)</dd>", chunk, re.S)}
+            am = re.search(r'<span class="lc-area"[^>]*>(.*?)</span>', chunk, re.S)
+            if am:
+                area_txt = re.sub(r"\s+", " ", clean(am.group(1))).strip()
+                if area_txt:
+                    labels.setdefault("地区", area_txt)
             items[iid] = {
                 "cat": slug,
                 "name": clean(h.group(1)) if h else "",

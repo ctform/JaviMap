@@ -111,6 +111,7 @@ GUIDES = {
     "peewee-billboard": "到标记位置找到这块皮威广告牌，靠近拍摄收录。",
     "golf": "到标记的高尔夫球场，打一场高尔夫（完成球洞）即算完成。",
     "playlist": "到标记位置找到这份歌单物品，靠近拾取。",
+    "hidden-package": "到标记位置进屋/翻找黑色钱箱或藏货箱，拿走里面的现金与物资。官方已确认的固定点位没有时间和章节限制，找不到就看条目的室内楼层/具体家具位置描述（部分点位离开再回来会补货，但物品可能随机）。",
 }
 
 
@@ -146,6 +147,29 @@ def main():
     so_total = next((x["total"] for x in groups if x["slug"] == "standout-vehicle"), 0)
     if so_total and guides.get("standout-vehicle", {}).get("intro_zh"):
         guides["standout-vehicle"]["intro_zh"] = re.sub(r"全图共 \d+ 个点位", f"全图共 {so_total} 个点位", guides["standout-vehicle"]["intro_zh"])
+
+    # 2026-12-26 词条优化：从最新官方分类页「关于 XXX」补全缺失的官方中文类说明 intro_zh（不覆盖已定制的详细说明）
+    import html as _html
+    zh_dir = BASE / "raw" / "gta6map.io" / "zh_pages"
+    added_intro = 0
+    for g in groups:
+        slug = g["slug"]
+        fp = zh_dir / f"{slug}.html"
+        if not fp.exists():
+            continue
+        cur = guides.get(slug) or {"slug": slug}
+        if cur.get("intro_zh"):
+            guides[slug] = cur
+            continue
+        hs = fp.read_text(encoding="utf-8", errors="replace")
+        m = re.search(r"<h2[^>]*>关于[^<]{0,20}</h2>\s*<p[^>]*>(.*?)</p>", hs, re.S)
+        if m:
+            intro = _html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+            if intro:
+                cur["intro_zh"] = intro
+                guides[slug] = cur
+                added_intro += 1
+    print("official intro_zh filled for empty groups:", added_intro)
     guides_path.write_text(json.dumps(guides, ensure_ascii=False, indent=2), encoding="utf-8")
 
     n = sum(1 for t in tasks if t.get("trig_zh"))
