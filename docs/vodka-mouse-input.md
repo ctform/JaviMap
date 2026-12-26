@@ -4,19 +4,23 @@
 
 I could move JaviMap's cursor, but moving the mouse also rotated the camera. VODKA's F6 cursor mode stopped camera movement in my test. I want JaviMap to retain its own cursor without activating VODKA's cursor mode. I also need BBC for my intimacy mods, so I kept it in my setup. I have not established BBC as the cause of this input issue.
 
-I tested a local version of the raw-input filter and separate reader in Story Mode. The camera stayed still while I moved the JaviMap cursor. The log showed mouse reports being filtered. The implementation in this branch adds a reader readiness check and reload handling that still need an in-game retest.
+I tested the previous PR revision in Story Mode. Repeatedly opening and closing JaviMap worked. Mouse movement, clicks, wheel scrolling and camera stability all appeared correct. I tested mouse and keyboard only. Controller input and non-VODKA hosts remain untested.
+
+I also pressed F6 with JaviMap open and saw two cursors. This revision checks VODKA's F6 toggle state on opening the panel and sends F6 only if the state is active. I have not yet tested this new behavior in game.
 
 ## How I approached it
 
 - I first investigated cursor visibility and mouse state. A visible cursor and partially working clicks did not establish that JaviMap owned the movement input.
 - I tried suppressing look input and holding the camera position. The camera-hold approach produced visible flicker and background movement in my test. I removed that approach.
-- I checked VODKA's F6 behavior. It demonstrated that input isolation was possible, but using its cursor mode would introduce a second cursor owner. I left F6 alone.
+- I checked VODKA's F6 behavior. It demonstrated that input isolation was possible, but using its cursor mode would introduce a second cursor owner. I initially left F6 alone. Testing later showed that enabling it while JaviMap was open produced two cursors.
 - I investigated raw-input registration. Windows allows only one target window per raw-input device class within a process. Registering another mouse target in the game process can replace the existing registration.
 - I adapted [LightEastDS's dedicated raw-input approach](https://github.com/FiveNine/truekeys/pull/81). I use a separate reader process so JaviMap's mouse registration does not replace VODKA's registration in the game process. I credit LightEastDS for the suggestion and ownership analysis.
 
 ## Implementation and compatibility
 
-On a process named `vodka.exe`, I intercept the main executable's imported `GetRawInputData`, `GetRawInputBuffer` and `GetAsyncKeyState` where present. While the panel is open and the reader has confirmed registration, I clear mouse reports and suppress mouse-button state through those imports. Keyboard reports pass through. I do not set camera transforms or toggle VODKA's cursor. Other host processes retain the existing JaviMap mouse path.
+On a process named `vodka.exe`, I intercept the main executable's imported `GetRawInputData`, `GetRawInputBuffer` and `GetAsyncKeyState` where present. While the panel is open and the reader has confirmed registration, I clear mouse reports and suppress mouse-button state through those imports. Keyboard reports pass through. I do not set camera transforms. On opening the panel I check the VODKA toggle byte and send an F6 press and release only when it is active. I leave it unchanged when it is already off and leave its state unchanged on closing the panel.
+
+The state check scans the executable for the F6 toggle instruction sequence and validates that both accesses reference the same writable byte. I skip the toggle if the signature is absent or ambiguous. This depends on the VODKA build and needs verification after updates. I do not prevent a later manual F6 press while the panel is open. Other host processes retain the existing JaviMap mouse path.
 
 The reader receives raw input in its own process and forwards relative movement and buttons over a local pipe. It ignores input while the game is not foreground. No network service is involved in this input path.
 
@@ -37,4 +41,4 @@ With the game closed, copy `target/release/gta6_map_pad_hold.dll` to the mod dir
 3. Check the ViceHook log for `JaviMap raw reader: registration confirmed`, the installed import count and the blocked motion counters. A missing reader or failed registration leaves the raw filter inactive.
 4. If input remains broken, record the VODKA and ViceHook versions, installed import count, reader status, relevant log lines and other input mods. Close the game and restore the previous ASI and its matching files. Remove the new reader only if no other installation uses it.
 
-I recommend checking another ViceHook host as well as VODKA before merging. The unit tests cover mouse-packet clearing and preservation of keyboard and short packets. They do not replace in-game compatibility testing.
+I recommend testing with VODKA's cursor both on and off before opening JaviMap, then checking another ViceHook host before merging. The unit tests cover mouse-packet clearing and preservation of keyboard and short packets. They do not replace in-game compatibility testing.

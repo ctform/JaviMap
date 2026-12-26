@@ -73,6 +73,7 @@ mod img;
 mod raw_mouse;
 mod raw_filter;
 mod raw_relay;
+mod vodka_keys;
 
 const EVENT_NAME: &[u8] = b"gta6map:panel\0";
 const OWNER_NAME: &[u8] = b"gta6-map-panel\0";
@@ -311,6 +312,9 @@ unsafe fn script_main_impl() {
         if open != was {
             was = open;
             if open {
+                if raw_filter::is_vodka() && !vodka_keys::release_cursor() {
+                    log_line(Some(log), "JaviMap: VODKA cursor state unavailable or F6 could not be sent");
+                }
                 log_line(Some(log), "gta6-map-pad-hold: panel hold ON (pad except START + mouse isolated)");
             } else {
                 log_line(Some(log), "gta6-map-pad-hold: panel hold OFF");

@@ -102,8 +102,9 @@ fn blocking() -> bool {
 }
 
 pub fn is_vodka() -> bool {
-    unsafe {
-        let mut path = [0u16; 32768];
+    static HOST: std::sync::OnceLock<bool> = std::sync::OnceLock::new();
+    *HOST.get_or_init(|| unsafe {
+        let mut path = vec![0u16; 32768];
         let n = GetModuleFileNameW(ptr::null_mut(), path.as_mut_ptr(), path.len() as u32) as usize;
         if n == 0 || n >= path.len() {
             return false;
@@ -112,7 +113,7 @@ pub fn is_vodka() -> bool {
         name.rsplit(['\\', '/'])
             .next()
             .is_some_and(|s| s.eq_ignore_ascii_case("vodka.exe"))
-    }
+    })
 }
 pub unsafe fn install() -> usize {
     // I keep my hook addresses valid if another plugin retains them.
