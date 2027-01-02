@@ -31,7 +31,7 @@ GROUP_EN = {
     "scoop-container": "Scoop Containers",
     "meteorite": "Meteorites",
     "safe": "Safes & Codes",
-    "unique-weapon": "Gun Collection",
+    "unique-weapon": "Weapon Variants",
     "cocaine-flamingo": "Cocaine Flamingos",
     "magazine": "Magazines",
     "ahol-street-art": "Ahol Street Art",
@@ -106,7 +106,7 @@ SPECIAL_GUIDES = {
     },
     "unique-weapon": {
         "intro_en": "127 unique weapons on one list. Colored tags show how each one is obtained (Field Pickup, Gun Store, Gang Compound, Special Condition, Mission), sorted by source and weapon class.",
-        "how_en": "Open Gun Collection and group by the colored source tags: Field Pickup needs no fight, Gun Store items are bought at specific shops, Gang Compound items require raiding hideouts, Special Condition items need passwords or timed events, and Mission items come from missions. Read Background for exact steps.",
+        "how_en": "Open Weapon Variants and group by the colored source tags: Field Pickup needs no fight, Gun Store items are bought at specific shops, Gang Compound items require raiding hideouts, Special Condition items need passwords or timed events, and Mission items come from missions. Read Background for exact steps.",
         "tip_en": "Weapons marked for Ultimate Edition stores or specific chapters have that noted in Background. Once picked up, hold A / Space or click the button to mark done so you do not revisit them.",
     },
     "style-magazine": {

@@ -1,0 +1,2373 @@
+{
+  "build": "1.0.2.1",
+  "cards": {
+    "card-americas-next-top-hooker": {
+      "mk_a5qk30bd": "0x232a8d5d",
+      "mk_c1kwpmsf": "0x9243f182",
+      "mk_dnpp05d4": "0xca690080",
+      "mk_e2yw1vvw": "0x2d2fae79",
+      "mk_ex3x0vdq": "0xafa50449",
+      "mk_f2pagcjm": "0x48941959",
+      "mk_f96s2gqa": "0x4050b116",
+      "mk_fs9dafdm": "0xddb90a80",
+      "mk_g3khgptb": "0xe1e95d20",
+      "mk_g7342nxt": "0x81c6da2c",
+      "mk_gaa3y9t0": "0xf694607c",
+      "mk_gyhkbwwy": "0x5be3221a",
+      "mk_j6kfk0sp": "0x74314490",
+      "mk_mfp0jhbr": "0xb071fa32",
+      "mk_n0gj7ezz": "0xfd41e095",
+      "mk_n7hw6pnw": "0x192e1dd8",
+      "mk_qn3bqb3w": "0x5d52749e",
+      "mk_smc80ds3": "0x514a3436",
+      "mk_tbvwxvcb": "0x2a4de7b5",
+      "mk_xa9yrctj": "0xb1a147ee",
+      "mk_y2wydj3c": "0x2bf4af29",
+      "mk_ydwfezfp": "0x620d0c57",
+      "mk_z7gpzpt7": "0xe5ee1416",
+      "mk_z7kn9rxe": "0x5300b78e"
+    },
+    "card-backyard-wrestling": {
+      "mk_cqb8z9bh": "0xc0216890",
+      "mk_ezchr8xs": "0x4f1062af",
+      "mk_mr5eve38": "0x133604f0",
+      "mk_ms1bak6x": "0x4cb81f91",
+      "mk_nd41m15h": "0x341ce88d",
+      "mk_nye60be4": "0xcce23291",
+      "mk_ppwvx4qc": "0x0ec8cc84",
+      "mk_t4dddkbv": "0x4de89038",
+      "mk_tr96zw7z": "0x627feb34",
+      "mk_x52ft9bz": "0x2fa55a7c",
+      "mk_zer1m1yg": "0x905b2dc8",
+      "mk_zjnj08rm": "0x050c218c"
+    },
+    "card-delights": {
+      "mk_awa8h0jn": "0x4e613e05",
+      "mk_b7abgsfz": "0xa8f8a6b2",
+      "mk_c14rgs96": "0x4c36ff68",
+      "mk_c66f8yxs": "0x44dae8b3",
+      "mk_e9gctqg8": "0x22364108",
+      "mk_fzhxjx7r": "0x352aec78",
+      "mk_gkdc29h4": "0x800d7c8a",
+      "mk_kj0d8edr": "0xbb862ca0",
+      "mk_p02kxpn7": "0x24d59d1c",
+      "mk_p2b0cd5s": "0xbadd9b00",
+      "mk_pnsbxgrx": "0x3ff90023",
+      "mk_qf34wphp": "0x5eab2610",
+      "mk_qpck0r5t": "0xc95e17b4",
+      "mk_rjfkcsqg": "0xb60960ed",
+      "mk_rs98jxx2": "0x20440a6a",
+      "mk_vp7qq40s": "0x1ef84be7",
+      "mk_xw20zkeh": "0x94169672",
+      "mk_ypd24bba": "0x721099cd"
+    },
+    "card-ed-comics": {
+      "mk_cf52e2nf": "0x455a340e",
+      "mk_cygz9mwt": "0xce29e394",
+      "mk_dq54hrdw": "0xd2a4f27f",
+      "mk_dvv7c10p": "0x6fc07d27",
+      "mk_erhek6k3": "0xc6d47706",
+      "mk_ey1mwdsp": "0xe2e8ad2e",
+      "mk_ft8z4sng": "0xdd6228aa",
+      "mk_fzks2hat": "0xeeb227a7",
+      "mk_h2fj1a22": "0x2b088cfb",
+      "mk_jdra6v83": "0xd1c83399",
+      "mk_jpf4a2tf": "0x7d4b1705",
+      "mk_k2mapsyp": "0x4af76a4f",
+      "mk_k3s3xjx0": "0x6ba59690",
+      "mk_kj1f3g4x": "0xa9660de6",
+      "mk_mdbxrcms": "0xa36d8c59",
+      "mk_ntrhdbw8": "0xef22a845",
+      "mk_nyvzsj94": "0x58309dfa",
+      "mk_p4wmantm": "0x2df1f57b",
+      "mk_pngnc65d": "0x077e70f7",
+      "mk_q2g3bfdn": "0x2e58cad9",
+      "mk_qywvcbck": "0xf96fde74",
+      "mk_r6bpbfcm": "0x8b433016",
+      "mk_rafayns8": "0xc6d35567",
+      "mk_rnejpvg8": "0x2ea8a406",
+      "mk_rq6t46nv": "0x06c445b2",
+      "mk_rvmfjrt1": "0x7578d8bb",
+      "mk_sqe3tvrg": "0x36e3667a",
+      "mk_sszj7g2t": "0xebd4f621",
+      "mk_tqxnjn2x": "0xe33a6d7a",
+      "mk_vp553kzq": "0xfabee403",
+      "mk_vqf8fgxk": "0xce5e68e1",
+      "mk_vz7zphys": "0x7818f724",
+      "mk_wsj970by": "0x43f750a4",
+      "mk_yr90xq3e": "0x2e5df19d",
+      "mk_zm4rfczd": "0x8c87e1d5",
+      "mk_zwz3yc0x": "0xe8031239"
+    },
+    "card-jack-of-hearts": {
+      "mk_acety5dr": "0x16d5af68",
+      "mk_aeayvrh2": "0xb95194d0",
+      "mk_bpd4vmhb": "0x79c3abc4",
+      "mk_c0ax7mf9": "0x3df219a7",
+      "mk_ckrn3ejn": "0x106d0e1a",
+      "mk_dt09mje3": "0x0343c784",
+      "mk_e5ssfper": "0x4d01e51d",
+      "mk_ej8y41en": "0x9e5de013",
+      "mk_f49ny612": "0x1510a096",
+      "mk_gh8zhhyp": "0x331a3317",
+      "mk_hf17c66j": "0x5e5bc632",
+      "mk_j19s4kmr": "0x87046b41",
+      "mk_j56vcgaz": "0xafd5868d",
+      "mk_m6bscds8": "0x1b8aba5c",
+      "mk_mht2rq7m": "0x6b661eaf",
+      "mk_mme15z6j": "0x4ee46f64",
+      "mk_nr11wah6": "0xaf16bad8",
+      "mk_p2ctz1s7": "0x6a66b4b9",
+      "mk_p6v0vg6t": "0x2ea8be21",
+      "mk_p8yqxnj0": "0x165485f2",
+      "mk_pcxk6a89": "0x3b6d2154",
+      "mk_pjkpr5sk": "0x153b7d71",
+      "mk_pjsbtyj7": "0x4459b221",
+      "mk_qv1phtxs": "0x0c8425d7",
+      "mk_sd17fdhe": "0xe49629b7",
+      "mk_tq2pcta9": "0x2e76183b",
+      "mk_vqkqhqvn": "0xc2116bb5",
+      "mk_vx96grqv": "0x55600f1e",
+      "mk_wby5kvsf": "0xb0eaa998",
+      "mk_xa8qpe9g": "0x6b6f10f7",
+      "mk_xevn1h1q": "0x5bfc8b0a",
+      "mk_yms96gk0": "0x62afce89",
+      "mk_ys3j34xb": "0xc1b9a927",
+      "mk_zfmrshfj": "0xea22b147",
+      "mk_zg1eyxtj": "0x6b9ec648",
+      "mk_zhmy3d6b": "0x514c6370"
+    },
+    "card-legends-of-ratface": {
+      "mk_a186sj3w": "0x0ae56874",
+      "mk_adafhhf9": "0x579de0e2",
+      "mk_b1sgs8cn": "0xc573f8fd",
+      "mk_bbq2aesj": "0x603cd250",
+      "mk_dv00nhbc": "0x6e1772d4",
+      "mk_dvk1nhjc": "0xb994ccef",
+      "mk_ec97tr57": "0xb6e7969f",
+      "mk_evjtd5te": "0x62a4557c",
+      "mk_f2d2nw3f": "0xbc824dfc",
+      "mk_g2w4f5qn": "0x6940ca38",
+      "mk_gb9mmks3": "0x83c356b6",
+      "mk_gvxcbpqt": "0x6d5f84e8",
+      "mk_gxthnt7s": "0x8e68a5d2",
+      "mk_k6geb0xv": "0x46a57460",
+      "mk_k93jaqw8": "0xaaf44d24",
+      "mk_krfmzyny": "0x50679dce",
+      "mk_md2emhka": "0xfd33c453",
+      "mk_mjm25e6z": "0x5c5ff1a6",
+      "mk_mvt9evr5": "0x1012f014",
+      "mk_qhq88rgr": "0x189e765a",
+      "mk_r6h0mjyh": "0xf8860e6b",
+      "mk_r7aad4sn": "0x2ffc0d8f",
+      "mk_rkvy43c1": "0x3271ab33",
+      "mk_rsm4qj17": "0x0b5e4e80",
+      "mk_rz5d8gc9": "0xdd3d61eb",
+      "mk_rz78nd69": "0xe1d7e82f",
+      "mk_s7amxw1p": "0x1400ef20",
+      "mk_v0hfpvd6": "0x08c8f7c2",
+      "mk_vdcv76x6": "0x97c73a3b",
+      "mk_wfbr25vd": "0xb3760039",
+      "mk_wpjzx4rr": "0x7a2ad505",
+      "mk_x1detqsj": "0x9f0d8320",
+      "mk_xqm17tpg": "0x15b41cd5",
+      "mk_xvk7vzyv": "0x51f0c6dd",
+      "mk_zxyhwgzy": "0xf6895f6b",
+      "mk_zyf92xwx": "0x7e7c2259"
+    },
+    "card-liberty-city-penetrators": {
+      "mk_b1ht0gqv": "0x5fc2e954",
+      "mk_br66nhaw": "0xea68dcf2",
+      "mk_c4gv35c0": "0x263f5855",
+      "mk_cy3mwakx": "0xf50a7b2f",
+      "mk_dchnrd64": "0xe3f4df6e",
+      "mk_f2eh3852": "0x79a860b4",
+      "mk_fg5w1bqm": "0xf1d4484b",
+      "mk_fqxzrvzw": "0x4ac7f0df",
+      "mk_gn8kxzxc": "0xbfdb61e1",
+      "mk_n0w5strm": "0xaab63b7d",
+      "mk_n1gq69gb": "0x30545cfb",
+      "mk_n2a206rw": "0x6594783f",
+      "mk_ndx1f3kq": "0x69818e68",
+      "mk_qj2qs7hn": "0x912ad862",
+      "mk_rh0en17s": "0x9e8c5f38",
+      "mk_rzgkn2fk": "0xe24d3dec",
+      "mk_vbrcyhf5": "0xec773775",
+      "mk_wkasd3k9": "0x1be6ce57",
+      "mk_xszsg9m3": "0xc7e45d2f",
+      "mk_y2v457bw": "0xf2cc2369",
+      "mk_ycnsq5pd": "0x0f489d54",
+      "mk_yq90kpqx": "0xd042a161",
+      "mk_zd7n3xhp": "0x445f338f",
+      "mk_zhqhh76t": "0xa1397659"
+    },
+    "card-liberty-city-swingers": {
+      "mk_a5a1q4th": "0xc4c45597",
+      "mk_abtcp7fb": "0xdfdfbb20",
+      "mk_avc4x3by": "0x5ecd5d10",
+      "mk_cfctm3pf": "0x2703387e",
+      "mk_cqphd59s": "0x33e24a63",
+      "mk_db9myvv8": "0x9c327f87",
+      "mk_fft2krqm": "0xc12ca6ff",
+      "mk_fqbxarew": "0x7bff2e99",
+      "mk_g20468j9": "0x0a211716",
+      "mk_gx9rwh6r": "0x855fa773",
+      "mk_hm0jz6sa": "0x20736295",
+      "mk_j7q1pyyk": "0xbd3486bd",
+      "mk_k057hx4m": "0xa12d802f",
+      "mk_pfec5vev": "0xf0531458",
+      "mk_pretrvct": "0xdacfae14",
+      "mk_qb00n0a1": "0x376eba26",
+      "mk_qkd9wr32": "0x2f888f16",
+      "mk_r0hf1sbe": "0xafa41321",
+      "mk_r42mjedc": "0xa9f8ab84",
+      "mk_t8y48476": "0x763592f8",
+      "mk_tc8hsbpc": "0xba057c5c",
+      "mk_znpe6a3r": "0xe7e860ff",
+      "mk_zzfd0qrb": "0xad78c423",
+      "mk_zzr3v3kw": "0x470093f0"
+    },
+    "card-liberty-city-wrath": {
+      "mk_a3mnksz8": "0x048d7be0",
+      "mk_amenwmb1": "0xa7eefdc2",
+      "mk_canakjdk": "0x0f292365",
+      "mk_cbjx22zd": "0x32e13752",
+      "mk_dz62ec5z": "0x1901834a",
+      "mk_gg6yrrep": "0x24de9824",
+      "mk_gj86zr3b": "0x2a1f8754",
+      "mk_hxr0bdb6": "0x407d7114",
+      "mk_jx7ytbq6": "0x90e341ef",
+      "mk_jzqhvmd5": "0x453d6953",
+      "mk_kshbn9ed": "0x23be296f",
+      "mk_m77n2x8r": "0xd41f1c72",
+      "mk_mbzqaxbf": "0x9878a8d4",
+      "mk_nwed0fd3": "0x2f98ba8e",
+      "mk_qkeq8pjc": "0x2ff95c91",
+      "mk_rkmns30n": "0xabdc90aa",
+      "mk_rsqryey6": "0xb4a5d204",
+      "mk_w2mra0t0": "0x386388c3",
+      "mk_xvjmvnsv": "0x8997d8ce",
+      "mk_xy0h1xz3": "0x50f1e1ad",
+      "mk_y64393bg": "0x5b41c467",
+      "mk_z32rgh54": "0xe08f15a2",
+      "mk_z6xbe82b": "0xb20e375c",
+      "mk_z9sbjk7p": "0x398583c2"
+    },
+    "card-los-santos-corkers": {
+      "mk_a3njmj8a": "0xc6181e1e",
+      "mk_bz6t831f": "0x2fdd616b",
+      "mk_chq0wxe3": "0x303b5db5",
+      "mk_djamegsx": "0x75e96e06",
+      "mk_fd7ap16v": "0x176224ac",
+      "mk_fhc7ewbr": "0x31934269",
+      "mk_fp4p9dv1": "0x587acc34",
+      "mk_gbnky4fp": "0xca34b660",
+      "mk_hrprcgzv": "0x6789b250",
+      "mk_hxqszfmk": "0x2feda9f6",
+      "mk_mjdgmjkb": "0x77e5e66a",
+      "mk_nxdxp4mm": "0xa059e3de",
+      "mk_qda5sj3n": "0x9b7e440b",
+      "mk_r78wnsvh": "0x72ee9d8f",
+      "mk_rtardva7": "0xaf4edfa8",
+      "mk_rzw5k0e7": "0xb3d1bde1",
+      "mk_sb1fhd3n": "0xd4fbc37a",
+      "mk_te2ecjhm": "0x7fb140e2",
+      "mk_v4amf5v0": "0x508153b4",
+      "mk_vc0ba84g": "0x0db76332",
+      "mk_vdpctcqs": "0x59c57d17",
+      "mk_wyg7smx9": "0x3dacd128",
+      "mk_ygrenc10": "0xd5b89747",
+      "mk_z3ynfqq3": "0xfa9daf56"
+    },
+    "card-los-santos-panic": {
+      "mk_a0qnedxa": "0x41d0bdf5",
+      "mk_a9k2thtf": "0x82e1fe79",
+      "mk_bhsdswv5": "0xbfb94f95",
+      "mk_c5hjzvcm": "0x571f0c03",
+      "mk_dah1hmdn": "0x67dc8559",
+      "mk_drk7kt09": "0x30c0b846",
+      "mk_e9zt1hy5": "0x3cb89cae",
+      "mk_h8z21edd": "0xd274f429",
+      "mk_hksfj7yd": "0xff358ccb",
+      "mk_jv2vp9j3": "0x00f01fa2",
+      "mk_kd80jvxs": "0xf9facab0",
+      "mk_mvczvg4n": "0xa8870043",
+      "mk_mz61b3fg": "0xc9d2ce29",
+      "mk_pr4akk6y": "0x6a80ceaf",
+      "mk_q8mtzcze": "0x435704f8",
+      "mk_r8v5s7gn": "0x34ddead6",
+      "mk_sb3yzgjk": "0x2e054e23",
+      "mk_swed70j1": "0x2643e352",
+      "mk_t1v2a63m": "0x6c6e29d4",
+      "mk_t4b46ecx": "0x5db33c04",
+      "mk_tdejpdkq": "0x2a7ad729",
+      "mk_vqvzqm8x": "0x46c45c76",
+      "mk_x6r0bs23": "0x154ab3df",
+      "mk_xp0z0zbx": "0xb5484e80"
+    },
+    "card-los-santos-pounders": {
+      "mk_a8ehj6k3": "0x500f931f",
+      "mk_amve62hs": "0x5419be28",
+      "mk_ayvyme2b": "0xadcf3fc2",
+      "mk_bp8zh9md": "0x4bccff6b",
+      "mk_ckx93d13": "0x049e23a3",
+      "mk_cnphfjc7": "0x995a0d10",
+      "mk_dzc40rae": "0xdf3c54c5",
+      "mk_f22556x6": "0x10154655",
+      "mk_fxnb0y9t": "0x799ee75e",
+      "mk_gma8m3j8": "0x62c191a7",
+      "mk_gn1973z2": "0x14bd4f01",
+      "mk_h16qd1yf": "0x305ea4a2",
+      "mk_hhmnc70d": "0x9c302718",
+      "mk_hs4hefsd": "0x9d8a7381",
+      "mk_mdqstqj9": "0x39e106d7",
+      "mk_qhvfkd7m": "0xc6f36a5e",
+      "mk_qrey99ka": "0x18c5df20",
+      "mk_r7t4nx5p": "0xb02cc92c",
+      "mk_ryzrt99h": "0x93b99652",
+      "mk_sppk8gtb": "0xafc55da3",
+      "mk_xts2nmrq": "0x7c92a41b",
+      "mk_yc5jccbk": "0x1f241309",
+      "mk_zjmmkjea": "0xbf3ea6e9",
+      "mk_ztpf504h": "0xf4d87bb4"
+    },
+    "card-nine1nine": {
+      "mk_a8xf0q4r": "0x814bde98",
+      "mk_a9awbdjb": "0x7329b6ad",
+      "mk_an8386nh": "0xb70f8a81",
+      "mk_bapjp6j4": "0x5bc358b9",
+      "mk_d71p16js": "0x092176f0",
+      "mk_da56fy46": "0x137b77d0",
+      "mk_e31rfx2g": "0x8a56e7a3",
+      "mk_ek1wsbfq": "0xf114c845",
+      "mk_f4qnxjzs": "0xf9675d91",
+      "mk_g37pfkr9": "0x42eddfca",
+      "mk_haras4er": "0xc8d653ae",
+      "mk_hpwkx7y8": "0xddb0cb10",
+      "mk_j4dx3mw9": "0xb51c2cef",
+      "mk_k8vdgvxx": "0xeea3bcf7",
+      "mk_kb0bbk3q": "0xf0a0ce00",
+      "mk_mycmn10f": "0x828862ba",
+      "mk_nwpqbn1n": "0x9a0d66b5",
+      "mk_pcgp3ngz": "0x0da43565",
+      "mk_q3mzgvyj": "0x41af7863",
+      "mk_qg4x0m3q": "0x3ffcccce",
+      "mk_qpcyh9w0": "0x5140ad28",
+      "mk_r0qjceps": "0x6659d2bf",
+      "mk_s36xtqcz": "0xef711b98",
+      "mk_s8jag4f1": "0x8a0d4170",
+      "mk_sdrvrn1q": "0x57bfd80f",
+      "mk_skxmwk5p": "0xc15610e6",
+      "mk_t95by60r": "0xa37bf492",
+      "mk_tf14jp07": "0x21224c7f",
+      "mk_vcd0re92": "0x19d57817",
+      "mk_vrg2a0nd": "0xb59983a5",
+      "mk_vxq18eh0": "0x8c307541",
+      "mk_w651zw6q": "0xd3a2f817",
+      "mk_wzbtpes0": "0x6f1cd701",
+      "mk_y7wecnw3": "0xed13c814",
+      "mk_ye1xvsda": "0xfff7d795",
+      "mk_z1y9s776": "0x86b8fb8b"
+    },
+    "card-right-wing": {
+      "mk_a8snh7p2": "0x57d4bf08",
+      "mk_ag0534hy": "0xef91f4b2",
+      "mk_avr5jf2q": "0x9da2089c",
+      "mk_bhjcc8y0": "0xdd120c4f",
+      "mk_c2gdcped": "0x1f9efe8f",
+      "mk_dcewnhhg": "0x109d60e4",
+      "mk_dnyf9dbk": "0x830f3ee3",
+      "mk_e1s9jqje": "0x43b480e2",
+      "mk_e2zq6s6r": "0xcca8c342",
+      "mk_ezv47s8m": "0x220e9418",
+      "mk_fhxpabnb": "0x32f3cd36",
+      "mk_ftsxfak9": "0x9a2458bb",
+      "mk_g07d75gy": "0xcd135d16",
+      "mk_ggcqc37q": "0xa6eea6bc",
+      "mk_gmrz7her": "0x89826a64",
+      "mk_j56p2pjc": "0x78922e61",
+      "mk_k0fptfdh": "0x70aea6d9",
+      "mk_m377ayd9": "0x5c8e41ce",
+      "mk_mxp7rdz1": "0x8233cd45",
+      "mk_pg7722ej": "0xa267245f",
+      "mk_q9e71v6h": "0x8dfec2d8",
+      "mk_qfmtqnjf": "0xf55317af",
+      "mk_qfxw6m9y": "0x776dea32",
+      "mk_rh6nv1r1": "0xfb848249",
+      "mk_rznt99kc": "0xc8ea9878",
+      "mk_s7wfzn5n": "0x71eaf1c2",
+      "mk_sh0wg5qq": "0x0de8779b",
+      "mk_tj2w93tv": "0x46288c46",
+      "mk_tn6yavsc": "0x61928faa",
+      "mk_vxm5ddse": "0xac419293",
+      "mk_x3kzakff": "0xc4dde9b0",
+      "mk_xfv5ppmd": "0xeabd9406",
+      "mk_xp4yzy0k": "0x5bb7ec56",
+      "mk_yjcwhsc9": "0x4ce552cf",
+      "mk_yka12etd": "0xa31a4dd7",
+      "mk_zh9eq1za": "0x9ac312b5"
+    },
+    "card-vice-city-club-de-futbol": {
+      "mk_a47jnea7": "0x3828bd3a",
+      "mk_azhcg2cm": "0x4f602f8c",
+      "mk_b6m6d1jf": "0xd9558bac",
+      "mk_bzw6f1t2": "0xe31bef60",
+      "mk_crdtxe0p": "0xbaf7745a",
+      "mk_dh9pk0e5": "0x50cdf5cf",
+      "mk_dmmsjd0m": "0x4d3f38a3",
+      "mk_dqjj189s": "0x2e092ba0",
+      "mk_dsgvv9z4": "0x9780fc9d",
+      "mk_dt6ejbds": "0x42343ab7",
+      "mk_gt6p9vrr": "0x4850c2f2",
+      "mk_gzt4xbes": "0x708daff3",
+      "mk_h5y8j0x1": "0xc30be253",
+      "mk_hqah0b8x": "0x340f43ae",
+      "mk_htxdjzxw": "0x88b7b6d9",
+      "mk_hxcef3b0": "0xd0a624a5",
+      "mk_hxs66jka": "0xc9053093",
+      "mk_j5rfae2d": "0x56932e79",
+      "mk_j9mjbcfh": "0x13947c0a",
+      "mk_ms55dryc": "0xb7e92849",
+      "mk_px54rqs5": "0xf10cc09c",
+      "mk_rr8ch0a0": "0x48f7bcd2",
+      "mk_s4h15qw6": "0xda632e8f",
+      "mk_s8g7qb89": "0xe23e1294",
+      "mk_sfrqhf50": "0x3f354d82",
+      "mk_t3n72x67": "0x02d39699",
+      "mk_wv2qpx7d": "0xda4ef492",
+      "mk_y2qw3w4m": "0x4657c20f",
+      "mk_y65p383t": "0x673ef516",
+      "mk_zepd9y0y": "0xcbbb99ae"
+    },
+    "card-vice-city-flamingos": {
+      "mk_a25bwt07": "0x97a50bc8",
+      "mk_cpgsg9t1": "0x15dd4bcb",
+      "mk_cy6xcpjy": "0xd98cf3c8",
+      "mk_cyt4p2n3": "0xf69a5487",
+      "mk_db3sr165": "0x77f0b5cc",
+      "mk_e45my2zf": "0xa90e42dc",
+      "mk_ewe2h3t0": "0x9bbd9a9c",
+      "mk_gnc4ms5n": "0xf86da63b",
+      "mk_hne77tkz": "0x9ecc9b92",
+      "mk_kkgtrv6b": "0xcfdb45fa",
+      "mk_kt4wqnka": "0x1d4206b7",
+      "mk_m54he0dv": "0x87b4e7f1",
+      "mk_mp4bxb6p": "0x5f09452e",
+      "mk_nvmjzepd": "0x73d11232",
+      "mk_q8rg8nr8": "0x40dcd84c",
+      "mk_qq0w68qt": "0x6203180e",
+      "mk_qtdjcqk9": "0xf0c56036",
+      "mk_swcwsthp": "0x1a078da5",
+      "mk_tqzfnxhe": "0xcf7537e3",
+      "mk_vkznwjfa": "0x39fb6a26",
+      "mk_w4gxem02": "0x0d803ab7",
+      "mk_x0axwnqb": "0xac7088f0",
+      "mk_y6xvvgc0": "0xc3f6e7a3",
+      "mk_z0ztcy8w": "0x8cffb5bf"
+    },
+    "card-vice-city-manatees": {
+      "mk_app8tfxn": "0xf4b78cdd",
+      "mk_dzkrj05z": "0x64ef2d07",
+      "mk_fc69qk2n": "0x5fa2c633",
+      "mk_fh6dzrh3": "0xbdb9f6d0",
+      "mk_fn8y6ez3": "0x2b282f5d",
+      "mk_gc7c4r58": "0xd477ad69",
+      "mk_gmcqnd5c": "0x1db04e77",
+      "mk_k1rgxnpk": "0x10f2c7c7",
+      "mk_kmafapk4": "0xe02065d5",
+      "mk_mtw8g7yw": "0xe1b971f4",
+      "mk_mwgh7w75": "0xd54d51bd",
+      "mk_n6mv2cey": "0x8d7539a8",
+      "mk_ng23aj73": "0x85ea4553",
+      "mk_nvjnr9j0": "0x91de8e2a",
+      "mk_pr88dpyf": "0xa88eb28c",
+      "mk_pzsekfvc": "0x841cceb8",
+      "mk_sa7a4z86": "0x1448d99e",
+      "mk_tzyebw1h": "0x7324880e",
+      "mk_v0hmrcfw": "0x36e8d5b3",
+      "mk_xnw1b1va": "0xa18a53f9",
+      "mk_yhs1k0xt": "0x7341ab52",
+      "mk_yvade7p6": "0xff938ecf",
+      "mk_z3ythb7x": "0xc15aa621",
+      "mk_zvg5g1jk": "0x386b274a"
+    },
+    "card-vice-city-narcos": {
+      "mk_cgbrb4wz": "0x351ae1d5",
+      "mk_cyfa69sr": "0xdc287a59",
+      "mk_epk2n22j": "0x66f11953",
+      "mk_g9hzjjkf": "0x6107c6d0",
+      "mk_geazwat4": "0x7f0a9519",
+      "mk_gv46ts2k": "0xef358d87",
+      "mk_hhs161xa": "0xd5badc22",
+      "mk_jhak9ekf": "0x431072a0",
+      "mk_m0ggz718": "0xc0172b83",
+      "mk_mgzzwnjb": "0xdb26cc1d",
+      "mk_mhbeek90": "0x4405a8d8",
+      "mk_q2vvnb4k": "0x6c608f07",
+      "mk_r7hseq72": "0x7020e158",
+      "mk_sg37t06k": "0x14ce6f2d",
+      "mk_te8wq62b": "0xe7937d92",
+      "mk_tf38dt3n": "0x6f06a3da",
+      "mk_v4qgbw1r": "0x30996ab4",
+      "mk_w0f9h2wj": "0x1d782bea",
+      "mk_w19qt0r3": "0x9d541504",
+      "mk_whwnp98f": "0xbfd206fb",
+      "mk_x4g2xmn2": "0x08fb3d65",
+      "mk_xcq5k8b4": "0x9fea54ae",
+      "mk_yxtgvc6h": "0x45c614ed",
+      "mk_zaa64xhv": "0xc9564945"
+    }
+  },
+  "collectibles": {
+    "ahol-street-art": {
+      "mk_a304easv": "0xbccd72c1",
+      "mk_b706c440": "0x13cb309f",
+      "mk_bk4j1kmk": "0x673f49f6",
+      "mk_bp5hmwte": "0xfe0b043f",
+      "mk_bwzrgfsn": "0xb2057729",
+      "mk_c3vbc3m3": "0xd5d541c6",
+      "mk_cna19362": "0xa2793d01",
+      "mk_cwnegs54": "0x0f801959",
+      "mk_d1s8g2gx": "0xa5c0c92c",
+      "mk_df8n28hj": "0x853d0705",
+      "mk_dmssdafj": "0xd8714a9e",
+      "mk_dp0pq6kf": "0x5403237e",
+      "mk_dqmq9fwt": "0xd67e3526",
+      "mk_dwxbhz0k": "0xa62a47cb",
+      "mk_dz9w10g3": "0xb44b60a5",
+      "mk_eczgc6b5": "0xf1966c36",
+      "mk_ehx35csj": "0x25d64605",
+      "mk_ekx18dx6": "0x21cfbdf8",
+      "mk_f0w0bx10": "0x803f939e",
+      "mk_f1e8rby8": "0x45280260",
+      "mk_fbax779s": "0x732bdf7f",
+      "mk_fnbz9z3v": "0x489b8b8f",
+      "mk_fxrvmem3": "0x6c4760ba",
+      "mk_g0sd4an2": "0x53bf9f87",
+      "mk_g2k4p79t": "0xadaf57e1",
+      "mk_g5we5qvk": "0x17f3440b",
+      "mk_ghye48th": "0xa4fd5d19",
+      "mk_gm3tkfza": "0x31dd5f33",
+      "mk_gtew8kjt": "0xefe5dda9",
+      "mk_gvswg9n8": "0x10253665",
+      "mk_gxa210b1": "0x00a61461",
+      "mk_gy69wdzv": "0x1742a7ae",
+      "mk_gzr85gv1": "0xc71ba453",
+      "mk_h6saj35n": "0xb096fae6",
+      "mk_he80g3hd": "0xedf5d511",
+      "mk_hf3p7ek9": "0x33e67ae1",
+      "mk_hzfp0g88": "0x1004b31e",
+      "mk_j6tpw85t": "0x7548feb9",
+      "mk_ja3f4yk8": "0x86e10a45",
+      "mk_jjjt6383": "0xad5ee3c4",
+      "mk_k1nb9vxb": "0xf8136ba0",
+      "mk_k1qat5pp": "0x58df29ce",
+      "mk_k2y8cda7": "0x2a6bd15c",
+      "mk_k9gyp6v3": "0x590e4836",
+      "mk_ksvvbv8b": "0xd2c2a0ff",
+      "mk_kymzvpfa": "0x513dab83",
+      "mk_m6ck68hn": "0xb7fb6da1",
+      "mk_mgy7p7y6": "0x0c7d9474",
+      "mk_msgvabz3": "0x1c6ab0de",
+      "mk_n55t61fy": "0xb47a70db",
+      "mk_n86erexn": "0x4e9e1664",
+      "mk_n8fhx52k": "0x42399e2d",
+      "mk_nctky9va": "0xa22a4c3b",
+      "mk_nmmj4jvm": "0x3ab370df",
+      "mk_npjxxxqd": "0x3f1b873f",
+      "mk_nqpe34v5": "0x3188dd62",
+      "mk_p2prskpm": "0x2a396897",
+      "mk_p43vfr9c": "0x961ac05c",
+      "mk_p5qgq33q": "0x11d42bd1",
+      "mk_p60hcnwm": "0xc2ddfdc2",
+      "mk_pe0nrqpt": "0x44831d2e",
+      "mk_pe4n58km": "0xb08d5921",
+      "mk_pg36yjpa": "0xa8b04f3f",
+      "mk_pt62gfw3": "0x2580d40a",
+      "mk_q23mqhm3": "0xded946bc",
+      "mk_q9m4jxp4": "0x6343430a",
+      "mk_qbtykymv": "0x3561f2ec",
+      "mk_qenebsvw": "0xb96088dd",
+      "mk_qh1rz0mr": "0xf62d8090",
+      "mk_qkem5nn9": "0x7f9ff867",
+      "mk_qrenmcbj": "0x9f373af9",
+      "mk_qrzsg09b": "0xc4af9189",
+      "mk_qxpsyrtj": "0xc9e48f43",
+      "mk_r4kyafm0": "0x00e3faed",
+      "mk_rdzc66rz": "0x1eead3f0",
+      "mk_rgd4y01r": "0x3b3bf0c8",
+      "mk_rjhy5mqr": "0x2331ce8c",
+      "mk_s731eps6": "0x5ac72fe6",
+      "mk_tfffbfht": "0xa414c280",
+      "mk_tg7xk95p": "0xd928b02f",
+      "mk_tmw8rbd1": "0x981cacbc",
+      "mk_tqh8whz5": "0xaaa1de4a",
+      "mk_tqq55j6p": "0x7b43f0df",
+      "mk_tsfp8bky": "0xa8f9ce7e",
+      "mk_v83rbdrj": "0x84228624",
+      "mk_w44w20p3": "0xcb6a14b2",
+      "mk_wdmzmjyb": "0x48aa2474",
+      "mk_wjgh3tb6": "0xb450e52c",
+      "mk_wnc85hnf": "0x5ee33a4a",
+      "mk_ww06jxms": "0x6b2b50ae",
+      "mk_wys47zc5": "0x4b43aca1",
+      "mk_x27ymqz3": "0xb3526483",
+      "mk_xn4bjyfb": "0x40da97cf",
+      "mk_xpeapn2w": "0x62f65a14",
+      "mk_y029hhj1": "0xd5743e02",
+      "mk_y0f19jyg": "0x25d2deba",
+      "mk_y6vd0nqz": "0x11849c32",
+      "mk_z26kwsr9": "0x61613bea",
+      "mk_z66rm8kn": "0x2910cb4a",
+      "mk_z9g5yvda": "0x2eb05569",
+      "mk_zan4hrra": "0x92ed23b9",
+      "mk_zdtdt8v6": "0x9d43b602",
+      "mk_zm5snrps": "0x3b3d099a",
+      "mk_zwsh2d2w": "0x83160f33",
+      "mk_zwt33kjb": "0x0804243d"
+    },
+    "gold-doubloon": {
+      "mk_acmp71bs": "0x380920be",
+      "mk_aet1ds34": "0x96cbdf5a",
+      "mk_arxtpyg2": "0x624afe34",
+      "mk_ask0cwnw": "0x7efa3792",
+      "mk_avd7hbtj": "0x3a442664",
+      "mk_b3gmxx4p": "0x9e25fd8e",
+      "mk_b6yaask7": "0x836e3f96",
+      "mk_b99s2ags": "0x6b0f976e",
+      "mk_b9s61g4f": "0x1ffe70b5",
+      "mk_bb4wmcnw": "0x93d66597",
+      "mk_bdm9b5rf": "0x712da28a",
+      "mk_bjqfd8e8": "0x0737c80b",
+      "mk_c6j0zzwp": "0x1e9b6f0f",
+      "mk_c9e7ss8s": "0x2cd60b88",
+      "mk_cfx24ynm": "0xe8f303ab",
+      "mk_d663bv1q": "0xbdb6ad33",
+      "mk_d8ww7vq4": "0x67850a08",
+      "mk_d9b23v58": "0x9cccea44",
+      "mk_dk1z3qz0": "0x2c90141f",
+      "mk_dq3e7mt0": "0x1069583e",
+      "mk_e26yt12g": "0x9a4674ff",
+      "mk_ea5mdt0z": "0xcd743e73",
+      "mk_efpp5j9s": "0xf98c2e14",
+      "mk_egwgthy6": "0xcc3f4a44",
+      "mk_evgnnkns": "0x877fd042",
+      "mk_ezb1kver": "0x8b50560b",
+      "mk_fp80p6cg": "0x34482668",
+      "mk_fwwz5hzz": "0x1519e52f",
+      "mk_fxtxn5at": "0x9a28ebb3",
+      "mk_fy2fk5e2": "0x7589ab86",
+      "mk_fyt398pa": "0x4753323b",
+      "mk_g0v8zpks": "0x76889dbc",
+      "mk_gbk2mcz9": "0xd981ea6c",
+      "mk_ggbvnzcd": "0x35f2a584",
+      "mk_gmgmk1rq": "0x6ea9959d",
+      "mk_gz03kpw3": "0x8b76d760",
+      "mk_h4457g09": "0xafeb919d",
+      "mk_h48g0cxe": "0x536d674e",
+      "mk_h5bwzbwt": "0xff2fb7ff",
+      "mk_h7bpb5af": "0x49e4c475",
+      "mk_heavsz4h": "0xf54329f3",
+      "mk_hy10drpe": "0xbe363bda",
+      "mk_j8kj9zx5": "0x85c9497d",
+      "mk_jdrsnztk": "0x5952eaf0",
+      "mk_jp41pa3r": "0x7b5fb496",
+      "mk_jrjd86s6": "0xd71f6f80",
+      "mk_jxxjkmxz": "0xcfa8debf",
+      "mk_k16rcn0d": "0x4ae84e1b",
+      "mk_k5daxyey": "0x02db40b2",
+      "mk_m10f6p8r": "0xacca10fd",
+      "mk_m1kbbkb2": "0xb2cca6db",
+      "mk_m62ew6r9": "0xc003b770",
+      "mk_m6m40y3d": "0x8300462f",
+      "mk_mjs2qe4z": "0x8042b130",
+      "mk_mtnrtb58": "0x5c6d790a",
+      "mk_mvcnnapn": "0xa1b1f526",
+      "mk_n8a4swpr": "0xac8189b1",
+      "mk_n93d9139": "0x7e5fb421",
+      "mk_ne5vj1sg": "0x61ac03cb",
+      "mk_p54pzg07": "0x26960b04",
+      "mk_pg2cxhv4": "0x23b7010d",
+      "mk_pk52kd55": "0x35a2238f",
+      "mk_prn5f8k7": "0xb0bea0e7",
+      "mk_pxbetkzd": "0x803d3e65",
+      "mk_qapfd52j": "0x3ddd3c2e",
+      "mk_qgcwfa86": "0xee851556",
+      "mk_qz61k2jh": "0x65a7fbfb",
+      "mk_r3ttz9pv": "0x020141eb",
+      "mk_rtvngmhd": "0xe9cb8e97",
+      "mk_rytfywkt": "0x8d1452e2",
+      "mk_s04eapgp": "0x62d8e946",
+      "mk_s98ckxyg": "0xdb1167e8",
+      "mk_s9d90nsh": "0xc0fd433c",
+      "mk_sk6paepp": "0x40d33ca5",
+      "mk_t2f3px6s": "0x7de9bd22",
+      "mk_tfsrhetp": "0x79d934f5",
+      "mk_tj0zx107": "0x55a4e2b4",
+      "mk_tq9rzpmw": "0x19b66d08",
+      "mk_tr6cy26w": "0xa266043a",
+      "mk_twqrhpeh": "0x87644866",
+      "mk_v19trcq3": "0x6ca610ae",
+      "mk_vhwdp0nz": "0x8b915871",
+      "mk_vxhfhhxt": "0x06d9cd20",
+      "mk_w03dsv78": "0xed1113be",
+      "mk_w1as1a30": "0x31a21400",
+      "mk_w6vs79z3": "0xd949f201",
+      "mk_w72fff80": "0x398596a0",
+      "mk_whz9ask1": "0x58ddef93",
+      "mk_wk92b43m": "0xece21364",
+      "mk_wp0d3jk7": "0x9547658c",
+      "mk_x24e4m83": "0xa70f8d89",
+      "mk_x8ex4r5q": "0xd67d65b3",
+      "mk_xfrapva2": "0x5e4df79a",
+      "mk_xm4bnz02": "0x4c035305",
+      "mk_xvanbcfy": "0x4ea84e0c",
+      "mk_y2gzbz4d": "0xa7fc106a",
+      "mk_y37eg978": "0x4932d03d",
+      "mk_y6q7q840": "0xac819a45",
+      "mk_yn2xj2qc": "0x7bdb3000",
+      "mk_yte24t5c": "0x108fe08c",
+      "mk_zsbnd5hw": "0xf72925be",
+      "mk_zw0jp1kt": "0x6d99990a",
+      "mk_zyfc51e5": "0xe4db8123"
+    },
+    "kenton-treasure": {
+      "mk_bavp1545": "0x7be487ae",
+      "mk_by1zde2p": "0x0f8ac5dd",
+      "mk_cam3t1zx": "0x742f68c2",
+      "mk_cp4dbw23": "0xa539f30a",
+      "mk_cz9ak3yf": "0xcb19ec97",
+      "mk_dgm0mpg1": "0x2b02365a",
+      "mk_eg18j6xq": "0xa2f04a0d",
+      "mk_f0x9ngef": "0xdf7ca845",
+      "mk_f5csrhn3": "0xeed658e3",
+      "mk_fejepmfh": "0x52b83662",
+      "mk_fw7sx7m8": "0x68e510ef",
+      "mk_fwgg89rn": "0xb2c303c7",
+      "mk_g8br9g1k": "0x4254a188",
+      "mk_k04d7hgy": "0x2e399177",
+      "mk_k0y4e52p": "0x653a219b",
+      "mk_kfhdjekv": "0xa437d1c4",
+      "mk_kn1xn1dx": "0xee45df9f",
+      "mk_mvmwmx8f": "0x3a2885ac",
+      "mk_n8cd4r40": "0x2708959b",
+      "mk_pak42f4r": "0xd6057100",
+      "mk_prh4gwtr": "0x521b7e54",
+      "mk_qsfxffqc": "0x6dab17f2",
+      "mk_qyaf416f": "0xab4a4eeb",
+      "mk_qyf8arfz": "0xe2e7de31",
+      "mk_rww9qhfe": "0xfbb85986",
+      "mk_rykv8rxb": "0x23fa401d",
+      "mk_s17364g2": "0x4c26fa50",
+      "mk_sq6h06aw": "0xea7cbef6",
+      "mk_svzeqzz9": "0x2b67b3f1",
+      "mk_t7vnte30": "0x82c98b2b",
+      "mk_vje8e08b": "0xc138c2c1",
+      "mk_vsfajy20": "0x9d0dbea0",
+      "mk_w6m71wzr": "0x6582624d",
+      "mk_wf98sfm2": "0xad2576d1",
+      "mk_wnw18630": "0x6c8870a3",
+      "mk_xzcxctx9": "0x691fe532",
+      "mk_yc44j55c": "0x5e98f6be",
+      "mk_yfqv8mpx": "0x74265e93",
+      "mk_z0ec2k87": "0x97b48f8b",
+      "mk_zw7te55w": "0x52ca3266",
+      "mk_zwy45d16": "0x28b6d5cb"
+    },
+    "meteorite": {
+      "mk_jcxqvrzt": "0x5934dbd2",
+      "mk_c9593a9x": "0x4fdd72cd",
+      "mk_jt10h7gp": "0xf2fa0f5e",
+      "mk_dkfycqf6": "0x042133bf",
+      "mk_xb04b0rf": "0x603b6c32",
+      "mk_y2hrjjvm": "0x811b2cce",
+      "mk_tbe3stgp": "0x33e01129",
+      "mk_x6hmxbvz": "0x0f7d4864",
+      "mk_m2zhte1v": "0x5dc8e4fa",
+      "mk_awh22vda": "0xcee94869",
+      "mk_mgef4dn9": "0x9f152003",
+      "mk_fpz182pt": "0xa680766c",
+      "mk_a7hq5gdm": "0x0243adf1",
+      "mk_hvhj7def": "0xa31e6f88",
+      "mk_tvba5rx5": "0x4aef3f47",
+      "mk_wzvetxjq": "0x9285cc47",
+      "mk_zqvevgv2": "0x7f37a11f"
+    },
+    "mural": {
+      "mk_dxchb3y1": "0x8ac4522b",
+      "mk_j1esckrh": "0x59818da8",
+      "mk_t1r6vnz5": "0x9c16f4d0"
+    },
+    "noflusher-tag": {
+      "mk_b2evg6na": "0x2bf5a46b",
+      "mk_bb98y4yr": "0xb447a889",
+      "mk_dgpq1drj": "0x5de48844",
+      "mk_g0d18vat": "0xec4e9896",
+      "mk_ggpr6bsw": "0x9091e11e",
+      "mk_gqpkjejx": "0x1da807d0",
+      "mk_h5y34f6y": "0x793b3ef5",
+      "mk_hn7xrsbt": "0x745fb53a",
+      "mk_hnm9nxcz": "0xc67c4cf2",
+      "mk_k8xhcjam": "0x3d4045ec",
+      "mk_mtjzepa8": "0x628d1199",
+      "mk_sj8jb0m6": "0x47795b72",
+      "mk_vv4ehmnm": "0x1071ed60",
+      "mk_xnwz6fcd": "0x8fb46be3",
+      "mk_zax7tn7g": "0xfa40c0fe"
+    },
+    "underwater-discovery": {
+      "mk_bc16ah28": "0x7b6fc90f",
+      "mk_cfnh51ap": "0xd8c87bda",
+      "mk_d3nccy04": "0x52fb7703",
+      "mk_e3kmxphq": "0x5a9c11d8",
+      "mk_e5ybskrt": "0x40ac5bb2",
+      "mk_epf7m46w": "0xc4b7e72a",
+      "mk_f09fw2tr": "0xf31bbd0d",
+      "mk_fb3bw9dy": "0x8f4e68f3",
+      "mk_gct3jkcw": "0x6e98a788",
+      "mk_gm8paa4y": "0x2338a30a",
+      "mk_gq552k87": "0x84b1e3bc",
+      "mk_h1beaesn": "0x629f8f96",
+      "mk_jx29dzyh": "0x0ae2e5cb",
+      "mk_jxsx5caf": "0x143cf3e6",
+      "mk_k38cwat2": "0x248d26bf",
+      "mk_kr1x5arn": "0xb5f94891",
+      "mk_m4sgfrf3": "0x654b9ba7",
+      "mk_n9f7bz77": "0xb2f543a5",
+      "mk_njqem5yf": "0xea6825de",
+      "mk_nv9ht9ja": "0xe47a0599",
+      "mk_nwkhfs6j": "0xd99b7330",
+      "mk_pb1zjejw": "0xb68db889",
+      "mk_q1cw51zp": "0x66972aea",
+      "mk_qp0jwx62": "0xe1551980",
+      "mk_s8bgrpqq": "0x236f990c",
+      "mk_sx6h5n0m": "0xdbd99451",
+      "mk_syd5g55v": "0x59ea1190",
+      "mk_tkfe6ya1": "0xf5f7c2c5",
+      "mk_w0dpqs1a": "0x38fa4f99",
+      "mk_x66xam54": "0x8f2d7c16",
+      "mk_xvazc5tx": "0xb91d3c84",
+      "mk_y3nrdbyv": "0x07b16638",
+      "mk_zg31txpz": "0x1e988e3e"
+    },
+    "waink-curiosity": {
+      "mk_abfrpq5a": "0x0edbe920",
+      "mk_bkdwy5qj": "0x9df18751",
+      "mk_bwhdbvpg": "0xd08277af",
+      "mk_bx7cazbt": "0xb7397fd6",
+      "mk_bxwe1wpx": "0x01a63ff1",
+      "mk_c371ddbe": "0x4239da30",
+      "mk_dvktsrdk": "0x67fea22d",
+      "mk_enhhmv95": "0x65449a91",
+      "mk_fpvptepw": "0xf3f53a40",
+      "mk_fs4tbk7c": "0xe8b426f6",
+      "mk_gyn6f00j": "0x79964d85",
+      "mk_havmjp3e": "0xbcad482d",
+      "mk_j4jp5a34": "0x56387e9d",
+      "mk_jqvgcv4d": "0x120800a9",
+      "mk_kx5qnkag": "0x83dce25e",
+      "mk_mdy6nkqm": "0xdf869017",
+      "mk_n8da6pce": "0x553284be",
+      "mk_nfj7f0gw": "0xaf473441",
+      "mk_q16w5vyp": "0x53187635",
+      "mk_q1gaq4se": "0x1ebd1337",
+      "mk_qtf71ja3": "0x684e2b41",
+      "mk_r6g8ppv7": "0x628a13e8",
+      "mk_ra8cx588": "0xeed53805",
+      "mk_rx3b6z19": "0x991588d6",
+      "mk_t0kqshv0": "0x31acb586",
+      "mk_t3tsdtfy": "0x1c020ead",
+      "mk_tp09xsjw": "0x90557d4a",
+      "mk_tpk3dmz8": "0x41a0d346",
+      "mk_v3x2j9nn": "0xc0804c6e",
+      "mk_wh0t8f1j": "0x27642922",
+      "mk_xmsts6d2": "0x85b6e219",
+      "mk_xzb0w39d": "0xdeb1fa05",
+      "mk_zvn1x51y": "0x7884c111"
+    },
+    "waink-landmark": {
+      "mk_a8cjxr4w": "0x62c79c3b",
+      "mk_aj10wvn0": "0x02a2c542",
+      "mk_b0eesrnw": "0x40bfd28c",
+      "mk_d9qxavrf": "0x0fd9dfac",
+      "mk_dzcjr1yd": "0xe2559381",
+      "mk_ecpnr7yq": "0x34cf33f6",
+      "mk_ew0973s9": "0x7805411a",
+      "mk_f638q7pf": "0xaa6f9f29",
+      "mk_fs1ffxz2": "0xfab1cb21",
+      "mk_fx92fx4h": "0x4ac3a6e8",
+      "mk_g1pn61yd": "0x8a42e595",
+      "mk_hrqdx1y8": "0x7f29dc0f",
+      "mk_m3rf0veh": "0x5856420d",
+      "mk_m5xvgrp2": "0xa173544a",
+      "mk_mm77aw77": "0x7441b757",
+      "mk_q2dvcg5k": "0xff98d15f",
+      "mk_r1mzdbcj": "0x8af265ec",
+      "mk_syszvgzq": "0x7ec3da27",
+      "mk_t1f58dxv": "0x43d79910",
+      "mk_tsd35d08": "0xdfc90afb",
+      "mk_v6428ze9": "0xb74f8002",
+      "mk_v73yy9m2": "0xece5abf9",
+      "mk_vdx74r7g": "0x92aeb6c1",
+      "mk_vy56zbzd": "0x546b7e93",
+      "mk_w7cvqbs3": "0xaaf324b9",
+      "mk_wrd0qp6r": "0x0d2fefed",
+      "mk_ydh1aqk5": "0x4df16adf",
+      "mk_yw17mg83": "0x2e5dacc0",
+      "mk_zawv3bfh": "0xcb3161d0",
+      "mk_zncec62p": "0xc281c1a5"
+    },
+    "waink-sculpture": {
+      "mk_afptrvr2": "0xd2fcf614",
+      "mk_b1f37ktc": "0xf8502d41",
+      "mk_e6bmkqrb": "0x1c2d085f",
+      "mk_edeg31na": "0xcf64f925",
+      "mk_ee16bq2r": "0x38dcb1b5",
+      "mk_g0n61y3w": "0x9a808610",
+      "mk_gq9afy1g": "0xfd433a7f",
+      "mk_hj26h259": "0x0d5aece3",
+      "mk_jf5wfw8d": "0xcb68f474",
+      "mk_jt1kapvq": "0xbf54d554",
+      "mk_km6494k5": "0x75ee3cec",
+      "mk_nf2h117c": "0xcae7d275",
+      "mk_p1yazbyb": "0x151fea3c",
+      "mk_rdeany7x": "0xd8058599",
+      "mk_rqqrhjyk": "0x30e5b788",
+      "mk_rsq8xbkt": "0xfa7c4a86",
+      "mk_s0f1633m": "0x365cc952",
+      "mk_tf6vav7y": "0x6cf96b53",
+      "mk_we5v18sp": "0xa5722783",
+      "mk_xgwkrkv7": "0xad6cb894",
+      "mk_zk1kps0m": "0x0955de18",
+      "mk_zvtw4eqg": "0x93b072cb"
+    }
+  },
+  "coordinates": {
+    "mk_s4h15qw6": {
+      "x": -2206.299,
+      "y": -2307.253,
+      "z": 4.376
+    },
+    "mk_h5y8j0x1": {
+      "x": -6190.302,
+      "y": -618.353,
+      "z": 6.396
+    },
+    "mk_zepd9y0y": {
+      "x": -6841.032,
+      "y": 3618.209,
+      "z": 6.92
+    },
+    "mk_dsgvv9z4": {
+      "x": -2657.12,
+      "y": 463.486,
+      "z": 4.031
+    },
+    "mk_t3n72x67": {
+      "x": -3282.377,
+      "y": 6307.727,
+      "z": 355.171
+    },
+    "mk_zaa64xhv": {
+      "x": -3278.718,
+      "y": 6308.237,
+      "z": 355.171
+    },
+    "mk_a47jnea7": {
+      "x": -591.398,
+      "y": -731.248,
+      "z": 14.628
+    },
+    "mk_gt6p9vrr": {
+      "x": -1876.622,
+      "y": 7023.221,
+      "z": 54.145
+    },
+    "mk_j5rfae2d": {
+      "x": -865.851,
+      "y": 1584.022,
+      "z": 5.152
+    },
+    "mk_crdtxe0p": {
+      "x": 1142.59,
+      "y": 2313.065,
+      "z": 5.077
+    },
+    "mk_wv2qpx7d": {
+      "x": -1372.805,
+      "y": -2333.246,
+      "z": 4.267
+    },
+    "mk_dmmsjd0m": {
+      "x": -6645.139,
+      "y": -252.929,
+      "z": 9.562
+    },
+    "mk_px54rqs5": {
+      "x": -1740.162,
+      "y": -1877.927,
+      "z": 4.971
+    },
+    "mk_b6m6d1jf": {
+      "x": 1605.712,
+      "y": 387.718,
+      "z": 4.704
+    },
+    "mk_rr8ch0a0": {
+      "x": 150.715,
+      "y": 3564.885,
+      "z": 3.618
+    },
+    "mk_bzw6f1t2": {
+      "x": -773.143,
+      "y": 409.651,
+      "z": 27.714
+    },
+    "mk_hxcef3b0": {
+      "x": -2043.085,
+      "y": 2843.536,
+      "z": 21.308
+    },
+    "mk_dt6ejbds": {
+      "x": -3254.186,
+      "y": 4058.664,
+      "z": 29.233
+    },
+    "mk_j9mjbcfh": {
+      "x": -1164.751,
+      "y": -202.527,
+      "z": 6.019
+    },
+    "mk_azhcg2cm": {
+      "x": 2158.712,
+      "y": -703.028,
+      "z": 5.381
+    },
+    "mk_s8g7qb89": {
+      "x": -194.599,
+      "y": -38.944,
+      "z": 3.295
+    },
+    "mk_htxdjzxw": {
+      "x": 1186.421,
+      "y": -1506.851,
+      "z": 4.252
+    },
+    "mk_dh9pk0e5": {
+      "x": -842.79,
+      "y": -553.692,
+      "z": 2.913
+    },
+    "mk_y2qw3w4m": {
+      "x": -6655.678,
+      "y": 601.517,
+      "z": 5.275
+    },
+    "mk_sfrqhf50": {
+      "x": 1545.236,
+      "y": 1601.165,
+      "z": 5.741
+    },
+    "mk_y65p383t": {
+      "x": -40.271,
+      "y": 3231.67,
+      "z": 3.962
+    },
+    "mk_jcxqvrzt": {
+      "x": -801.1,
+      "y": -6361.5,
+      "z": -48.2
+    },
+    "mk_c9593a9x": {
+      "x": -5865.4,
+      "y": -3755.9,
+      "z": -9.0
+    },
+    "mk_jt10h7gp": {
+      "x": -1290.8,
+      "y": -6179.4,
+      "z": -57.7
+    },
+    "mk_dkfycqf6": {
+      "x": -8011.1,
+      "y": 1888.3,
+      "z": -11.1
+    },
+    "mk_xb04b0rf": {
+      "x": -7988.4,
+      "y": 1940.0,
+      "z": -8.8
+    },
+    "mk_y2hrjjvm": {
+      "x": -1471.3,
+      "y": -5974.9,
+      "z": -16.4
+    },
+    "mk_tbe3stgp": {
+      "x": -1403.6,
+      "y": -5671.4,
+      "z": -31.1
+    },
+    "mk_m2zhte1v": {
+      "x": -2425.5,
+      "y": -7026.6,
+      "z": -59.7
+    },
+    "mk_x6hmxbvz": {
+      "x": -1103.4,
+      "y": -5465.2,
+      "z": -14.5
+    },
+    "mk_awh22vda": {
+      "x": -776.4,
+      "y": -6590.8,
+      "z": -36.2
+    },
+    "mk_mgef4dn9": {
+      "x": -3003.2,
+      "y": -6283.6,
+      "z": -6.2
+    },
+    "mk_fpz182pt": {
+      "x": -947.1,
+      "y": -6247.7,
+      "z": -51.1
+    },
+    "mk_a7hq5gdm": {
+      "x": -1526.2,
+      "y": -7083.2,
+      "z": -47.2
+    },
+    "mk_hvhj7def": {
+      "x": -1003.8,
+      "y": -5749.7,
+      "z": -37.5
+    },
+    "mk_tvba5rx5": {
+      "x": -600.2,
+      "y": -5465.1,
+      "z": -9.5
+    },
+    "mk_wzvetxjq": {
+      "x": -5745.7,
+      "y": -2983.0,
+      "z": -2.3
+    },
+    "mk_zqvevgv2": {
+      "x": -7762.3,
+      "y": -511.0,
+      "z": -5.0
+    },
+    "mk_acmp71bs": {
+      "x": -6466.4,
+      "y": -4654.5,
+      "z": -24.6
+    },
+    "mk_aet1ds34": {
+      "x": -7901.2,
+      "y": 409.0,
+      "z": -19.9
+    },
+    "mk_arxtpyg2": {
+      "x": -459.7,
+      "y": -4438.4,
+      "z": -49.0
+    },
+    "mk_ask0cwnw": {
+      "x": -489.3,
+      "y": -4313.7,
+      "z": -34.3
+    },
+    "mk_avd7hbtj": {
+      "x": -8146.5,
+      "y": 3330.7,
+      "z": -50.8
+    },
+    "mk_b3gmxx4p": {
+      "x": -4237.1,
+      "y": -5933.0,
+      "z": -42.0
+    },
+    "mk_b6yaask7": {
+      "x": 657.8,
+      "y": 5045.1,
+      "z": -10.4
+    },
+    "mk_b99s2ags": {
+      "x": -6467.1,
+      "y": -4686.0,
+      "z": -23.5
+    },
+    "mk_b9s61g4f": {
+      "x": -7227.7,
+      "y": -1514.0,
+      "z": -5.2
+    },
+    "mk_bavp1545": {
+      "x": -7658.853,
+      "y": -855.027,
+      "z": -24.558
+    },
+    "mk_bb4wmcnw": {
+      "x": -1341.1,
+      "y": -6299.1,
+      "z": -37.4
+    },
+    "mk_bc16ah28": {
+      "x": -7761.1,
+      "y": -514.7,
+      "z": -5.6
+    },
+    "mk_bdm9b5rf": {
+      "x": -4207.7,
+      "y": -6709.2,
+      "z": -4.2
+    },
+    "mk_bjqfd8e8": {
+      "x": -406.1,
+      "y": -4472.1,
+      "z": -80.9
+    },
+    "mk_by1zde2p": {
+      "x": -1867.208,
+      "y": -6984.474,
+      "z": -14.84
+    },
+    "mk_c6j0zzwp": {
+      "x": -8158.8,
+      "y": 3708.3,
+      "z": -66.6
+    },
+    "mk_c9e7ss8s": {
+      "x": -7858.2,
+      "y": 3805.3,
+      "z": -40.1
+    },
+    "mk_cam3t1zx": {
+      "x": -7090.8,
+      "y": -2542.8,
+      "z": -16.2
+    },
+    "mk_cfnh51ap": {
+      "x": -9679.9,
+      "y": 3352.9,
+      "z": -30.0
+    },
+    "mk_cfx24ynm": {
+      "x": -8338.8,
+      "y": 2557.7,
+      "z": -7.7
+    },
+    "mk_cp4dbw23": {
+      "x": -3226.562,
+      "y": -7506.3145,
+      "z": -10.985514
+    },
+    "mk_cz9ak3yf": {
+      "x": -2783.105,
+      "y": -6896.726,
+      "z": -9.154
+    },
+    "mk_d3nccy04": {
+      "x": -1102.2,
+      "y": -5463.5,
+      "z": -16.2
+    },
+    "mk_d663bv1q": {
+      "x": -8231.1,
+      "y": 1446.8,
+      "z": -42.1
+    },
+    "mk_d8ww7vq4": {
+      "x": 1110.7,
+      "y": -2133.8,
+      "z": -6.5
+    },
+    "mk_d9b23v58": {
+      "x": -6545.1,
+      "y": -2382.1,
+      "z": -2.6
+    },
+    "mk_dgm0mpg1": {
+      "x": -1881.109,
+      "y": -7013.377,
+      "z": -15.064
+    },
+    "mk_dk1z3qz0": {
+      "x": 903.5,
+      "y": -2379.3,
+      "z": -4.8
+    },
+    "mk_dq3e7mt0": {
+      "x": 2375.6,
+      "y": 1716.7,
+      "z": -8.7
+    },
+    "mk_e26yt12g": {
+      "x": -3854.8,
+      "y": -7079.5,
+      "z": -2.5
+    },
+    "mk_e3kmxphq": {
+      "x": -4354.9,
+      "y": -8107.4,
+      "z": -39.7
+    },
+    "mk_e5ybskrt": {
+      "x": -5869.4,
+      "y": -3756.9,
+      "z": -9.8
+    },
+    "mk_ea5mdt0z": {
+      "x": -494.8,
+      "y": -5275.7,
+      "z": -29.9
+    },
+    "mk_efpp5j9s": {
+      "x": 240.3,
+      "y": -2468.1,
+      "z": -56.4
+    },
+    "mk_eg18j6xq": {
+      "x": -3246.2546,
+      "y": -7498.403,
+      "z": -11.041376
+    },
+    "mk_egwgthy6": {
+      "x": -8529.4,
+      "y": 1426.7,
+      "z": -98.8
+    },
+    "mk_epf7m46w": {
+      "x": -946.2,
+      "y": -6248.4,
+      "z": -51.5
+    },
+    "mk_evgnnkns": {
+      "x": -4457.4,
+      "y": -5662.9,
+      "z": -55.1
+    },
+    "mk_ezb1kver": {
+      "x": -3616.0,
+      "y": -8026.0,
+      "z": -15.1
+    },
+    "mk_f09fw2tr": {
+      "x": -3245.7,
+      "y": -7500.9,
+      "z": -7.7
+    },
+    "mk_f0x9ngef": {
+      "x": -2650.88,
+      "y": -7159.93,
+      "z": -44.28
+    },
+    "mk_f5csrhn3": {
+      "x": -2564.449,
+      "y": -6815.87,
+      "z": -6.391
+    },
+    "mk_fb3bw9dy": {
+      "x": 840.1,
+      "y": 5490.3,
+      "z": -30.0
+    },
+    "mk_fejepmfh": {
+      "x": -3243.1274,
+      "y": -7519.742,
+      "z": -9.853969
+    },
+    "mk_fp80p6cg": {
+      "x": -1618.4,
+      "y": -5447.4,
+      "z": -23.7
+    },
+    "mk_fw7sx7m8": {
+      "x": -1882.388,
+      "y": -7021.268,
+      "z": -14.649
+    },
+    "mk_fwgg89rn": {
+      "x": -7620.759,
+      "y": -877.831,
+      "z": -31.436
+    },
+    "mk_fwwz5hzz": {
+      "x": 172.5,
+      "y": -2449.1,
+      "z": -38.5
+    },
+    "mk_fxtxn5at": {
+      "x": 1404.1,
+      "y": -1911.1,
+      "z": -13.9
+    },
+    "mk_fy2fk5e2": {
+      "x": -3531.2,
+      "y": -7064.8,
+      "z": -12.3
+    },
+    "mk_fyt398pa": {
+      "x": -474.0,
+      "y": -5254.4,
+      "z": -29.5
+    },
+    "mk_g0v8zpks": {
+      "x": -6546.1,
+      "y": -2415.1,
+      "z": -2.9
+    },
+    "mk_g8br9g1k": {
+      "x": -2563.53,
+      "y": -6805.219,
+      "z": -5.527
+    },
+    "mk_gbk2mcz9": {
+      "x": 1278.3,
+      "y": 3939.7,
+      "z": -11.9
+    },
+    "mk_gct3jkcw": {
+      "x": -7625.0,
+      "y": -4805.6,
+      "z": -26.0
+    },
+    "mk_ggbvnzcd": {
+      "x": -444.9,
+      "y": -4425.8,
+      "z": -44.5
+    },
+    "mk_gm8paa4y": {
+      "x": -3295.5,
+      "y": -7961.2,
+      "z": -22.8
+    },
+    "mk_gmgmk1rq": {
+      "x": -117.5,
+      "y": 6781.2,
+      "z": -88.0
+    },
+    "mk_gq552k87": {
+      "x": -7462.9,
+      "y": -2823.5,
+      "z": -20.0
+    },
+    "mk_gz03kpw3": {
+      "x": -3666.9,
+      "y": -7153.3,
+      "z": -10.2
+    },
+    "mk_h1beaesn": {
+      "x": -8772.6,
+      "y": -6754.2,
+      "z": -45.0
+    },
+    "mk_h4457g09": {
+      "x": -8060.9,
+      "y": 1373.7,
+      "z": -24.3
+    },
+    "mk_h48g0cxe": {
+      "x": -3703.8,
+      "y": -8080.7,
+      "z": -13.6
+    },
+    "mk_h5bwzbwt": {
+      "x": -504.4,
+      "y": -4351.6,
+      "z": -34.8
+    },
+    "mk_h7bpb5af": {
+      "x": -6168.3,
+      "y": -3524.0,
+      "z": -34.8
+    },
+    "mk_heavsz4h": {
+      "x": -2528.6,
+      "y": -6989.3,
+      "z": -54.1
+    },
+    "mk_hy10drpe": {
+      "x": -2595.4,
+      "y": -6988.2,
+      "z": -22.3
+    },
+    "mk_j8kj9zx5": {
+      "x": -1304.2,
+      "y": -6286.1,
+      "z": -41.2
+    },
+    "mk_jdrsnztk": {
+      "x": -127.2,
+      "y": 6770.6,
+      "z": -83.6
+    },
+    "mk_jp41pa3r": {
+      "x": -1218.9,
+      "y": -5642.3,
+      "z": -22.9
+    },
+    "mk_jrjd86s6": {
+      "x": -3991.9,
+      "y": -6313.0,
+      "z": -10.7
+    },
+    "mk_jx29dzyh": {
+      "x": -3888.7,
+      "y": -7562.2,
+      "z": -6.0
+    },
+    "mk_jxsx5caf": {
+      "x": -3005.5,
+      "y": -6279.9,
+      "z": -6.5
+    },
+    "mk_jxxjkmxz": {
+      "x": -2494.2,
+      "y": -7026.2,
+      "z": -47.7
+    },
+    "mk_k04d7hgy": {
+      "x": -2816.429,
+      "y": -6895.848,
+      "z": -8.334
+    },
+    "mk_k0y4e52p": {
+      "x": -2795.779,
+      "y": -6904.748,
+      "z": -9.338
+    },
+    "mk_k16rcn0d": {
+      "x": -150.2,
+      "y": 6769.6,
+      "z": -87.8
+    },
+    "mk_k38cwat2": {
+      "x": -1292.9,
+      "y": -6191.5,
+      "z": -51.0
+    },
+    "mk_k5daxyey": {
+      "x": 182.8,
+      "y": -2459.9,
+      "z": -42.3
+    },
+    "mk_kfhdjekv": {
+      "x": -7101,
+      "y": -2574.2,
+      "z": -16.5
+    },
+    "mk_kn1xn1dx": {
+      "x": -3250.493,
+      "y": -7490.6226,
+      "z": -10.993749
+    },
+    "mk_kr1x5arn": {
+      "x": -2779.0,
+      "y": -6905.9,
+      "z": -8.2
+    },
+    "mk_m10f6p8r": {
+      "x": 924.5,
+      "y": 4726.1,
+      "z": -22.2
+    },
+    "mk_m1kbbkb2": {
+      "x": -4265.7,
+      "y": -5869.7,
+      "z": -42.1
+    },
+    "mk_m4sgfrf3": {
+      "x": -774.2,
+      "y": -6591.4,
+      "z": -34.5
+    },
+    "mk_m62ew6r9": {
+      "x": 1290.4,
+      "y": 4045.3,
+      "z": -54.6
+    },
+    "mk_m6m40y3d": {
+      "x": -4064.3,
+      "y": -6642.5,
+      "z": -5.3
+    },
+    "mk_mjs2qe4z": {
+      "x": -6547.1,
+      "y": -2398.1,
+      "z": -3.0
+    },
+    "mk_mtnrtb58": {
+      "x": -4384.8,
+      "y": -6315.0,
+      "z": -8.9
+    },
+    "mk_mvcnnapn": {
+      "x": -7916.1,
+      "y": 439.8,
+      "z": -18.9
+    },
+    "mk_mvmwmx8f": {
+      "x": -7638.945,
+      "y": -846.532,
+      "z": -26.784
+    },
+    "mk_n8a4swpr": {
+      "x": -7253.4,
+      "y": -1670.4,
+      "z": -4.2
+    },
+    "mk_n8cd4r40": {
+      "x": -1875.962,
+      "y": -7034.73,
+      "z": -15.55
+    },
+    "mk_n93d9139": {
+      "x": 2564.4,
+      "y": -719.9,
+      "z": -5.3
+    },
+    "mk_n9f7bz77": {
+      "x": -1009.6,
+      "y": -5748.3,
+      "z": -29.0
+    },
+    "mk_ne5vj1sg": {
+      "x": -3732.5,
+      "y": -7875.2,
+      "z": -7.5
+    },
+    "mk_njqem5yf": {
+      "x": -1523.4,
+      "y": -7080.9,
+      "z": -43.3
+    },
+    "mk_nv9ht9ja": {
+      "x": -4294.5,
+      "y": -5832.9,
+      "z": -13.8
+    },
+    "mk_nwkhfs6j": {
+      "x": 2427.2,
+      "y": -1753.0,
+      "z": -18.5
+    },
+    "mk_p54pzg07": {
+      "x": -1614.6,
+      "y": -5468.1,
+      "z": -28.6
+    },
+    "mk_pak42f4r": {
+      "x": -2642.56,
+      "y": -7166.95,
+      "z": -48.23
+    },
+    "mk_pb1zjejw": {
+      "x": -7989.1,
+      "y": 1946.8,
+      "z": -8.0
+    },
+    "mk_pg2cxhv4": {
+      "x": 198.3,
+      "y": -2426.6,
+      "z": -32.7
+    },
+    "mk_pk52kd55": {
+      "x": 628.9,
+      "y": 5067.2,
+      "z": -11.0
+    },
+    "mk_prh4gwtr": {
+      "x": -1870.659,
+      "y": -6998.555,
+      "z": -14.843
+    },
+    "mk_prn5f8k7": {
+      "x": -3375.0,
+      "y": -7687.3,
+      "z": -79.4
+    },
+    "mk_pxbetkzd": {
+      "x": -1367.7,
+      "y": -6288.3,
+      "z": -33.4
+    },
+    "mk_q1cw51zp": {
+      "x": -1407.2,
+      "y": -5671.9,
+      "z": -18.9
+    },
+    "mk_qapfd52j": {
+      "x": -3640.4,
+      "y": -8058.2,
+      "z": -19.4
+    },
+    "mk_qgcwfa86": {
+      "x": -123.1,
+      "y": 6774.6,
+      "z": -87.1
+    },
+    "mk_qp0jwx62": {
+      "x": -494.0,
+      "y": -5277.5,
+      "z": -30.0
+    },
+    "mk_qsfxffqc": {
+      "x": -2795.686,
+      "y": -6888.001,
+      "z": -8.238
+    },
+    "mk_qyaf416f": {
+      "x": -2625.56,
+      "y": -7166.15,
+      "z": -51.69
+    },
+    "mk_qyf8arfz": {
+      "x": -7623.558,
+      "y": -867.647,
+      "z": -31.007
+    },
+    "mk_qz61k2jh": {
+      "x": -6494.5,
+      "y": -2934.1,
+      "z": -10.6
+    },
+    "mk_r3ttz9pv": {
+      "x": -968.7,
+      "y": -4951.6,
+      "z": -25.8
+    },
+    "mk_rtvngmhd": {
+      "x": 1060.1,
+      "y": -2279.0,
+      "z": -8.2
+    },
+    "mk_rww9qhfe": {
+      "x": -7064.1,
+      "y": -2545.2,
+      "z": -20.4
+    },
+    "mk_rykv8rxb": {
+      "x": -7056.5,
+      "y": -2581.8,
+      "z": -21.4
+    },
+    "mk_rytfywkt": {
+      "x": 899.0,
+      "y": 4706.1,
+      "z": -19.2
+    },
+    "mk_s04eapgp": {
+      "x": -483.8,
+      "y": -5260.0,
+      "z": -30.6
+    },
+    "mk_s17364g2": {
+      "x": -7076.8,
+      "y": -2579.1,
+      "z": -19.7
+    },
+    "mk_s8bgrpqq": {
+      "x": -5746.0,
+      "y": -2979.3,
+      "z": -2.8
+    },
+    "mk_s98ckxyg": {
+      "x": -8371.1,
+      "y": 2289.2,
+      "z": -3.9
+    },
+    "mk_s9d90nsh": {
+      "x": -4047.8,
+      "y": -6196.0,
+      "z": -7.9
+    },
+    "mk_sk6paepp": {
+      "x": 1157.8,
+      "y": -2074.6,
+      "z": -11.2
+    },
+    "mk_sq6h06aw": {
+      "x": -7047.8,
+      "y": -2568.9,
+      "z": -22.1
+    },
+    "mk_svzeqzz9": {
+      "x": -2614.01,
+      "y": -7159.39,
+      "z": -53.31
+    },
+    "mk_sx6h5n0m": {
+      "x": -1875.3,
+      "y": -7018.6,
+      "z": -15.1
+    },
+    "mk_syd5g55v": {
+      "x": -2425.8,
+      "y": -7026.2,
+      "z": -55.8
+    },
+    "mk_t2f3px6s": {
+      "x": -6832.2,
+      "y": -4497.9,
+      "z": -20.3
+    },
+    "mk_t7vnte30": {
+      "x": -2574.545,
+      "y": -6820.788,
+      "z": -7.06
+    },
+    "mk_tfsrhetp": {
+      "x": -7115.6,
+      "y": -4598.9,
+      "z": -34.5
+    },
+    "mk_tj0zx107": {
+      "x": 2415.0,
+      "y": 2126.3,
+      "z": -5.9
+    },
+    "mk_tkfe6ya1": {
+      "x": -2633.1,
+      "y": -7159.4,
+      "z": -46.0
+    },
+    "mk_tq9rzpmw": {
+      "x": -857.3,
+      "y": -4881.0,
+      "z": -27.3
+    },
+    "mk_tr6cy26w": {
+      "x": -3634.6,
+      "y": -8053.6,
+      "z": -19.7
+    },
+    "mk_twqrhpeh": {
+      "x": -439.6,
+      "y": -4343.9,
+      "z": -70.2
+    },
+    "mk_v19trcq3": {
+      "x": 2448.4,
+      "y": -871.2,
+      "z": -13.9
+    },
+    "mk_vhwdp0nz": {
+      "x": -6934.2,
+      "y": -4371.5,
+      "z": -5.5
+    },
+    "mk_vje8e08b": {
+      "x": -1866.293,
+      "y": -7027.2,
+      "z": -16.782
+    },
+    "mk_vsfajy20": {
+      "x": -7603.536,
+      "y": -865.834,
+      "z": -29.617
+    },
+    "mk_vxhfhhxt": {
+      "x": -2602.3,
+      "y": -6935.3,
+      "z": -14.3
+    },
+    "mk_w03dsv78": {
+      "x": -859.9,
+      "y": -4917.5,
+      "z": -26.8
+    },
+    "mk_w0dpqs1a": {
+      "x": -598.0,
+      "y": -5464.8,
+      "z": -8.3
+    },
+    "mk_w1as1a30": {
+      "x": -7699.3,
+      "y": -38.1,
+      "z": -19.9
+    },
+    "mk_w6m71wzr": {
+      "x": -2641.51,
+      "y": -7153.02,
+      "z": -44.45
+    },
+    "mk_w6vs79z3": {
+      "x": -2666.6,
+      "y": -6969.6,
+      "z": -13.6
+    },
+    "mk_w72fff80": {
+      "x": -471.5,
+      "y": -5264.3,
+      "z": -30.1
+    },
+    "mk_wf98sfm2": {
+      "x": -2631.42,
+      "y": -7153.31,
+      "z": -47.8
+    },
+    "mk_whz9ask1": {
+      "x": -1552.4,
+      "y": -5579.8,
+      "z": -51.7
+    },
+    "mk_wk92b43m": {
+      "x": -420.3,
+      "y": -4243.6,
+      "z": -70.3
+    },
+    "mk_wnw18630": {
+      "x": -2575.534,
+      "y": -6797.115,
+      "z": -4.618
+    },
+    "mk_wp0d3jk7": {
+      "x": 1115.6,
+      "y": -2092.3,
+      "z": -6.3
+    },
+    "mk_x24e4m83": {
+      "x": -3610.5,
+      "y": -7993.6,
+      "z": -10.6
+    },
+    "mk_x66xam54": {
+      "x": -801.7,
+      "y": -6362.8,
+      "z": -45.0
+    },
+    "mk_x8ex4r5q": {
+      "x": 930.7,
+      "y": 4683.1,
+      "z": -29.2
+    },
+    "mk_xfrapva2": {
+      "x": 167.9,
+      "y": -2443.7,
+      "z": -35.5
+    },
+    "mk_xm4bnz02": {
+      "x": 1022.8,
+      "y": -2249.4,
+      "z": -2.7
+    },
+    "mk_xvanbcfy": {
+      "x": -7629.0,
+      "y": -73.7,
+      "z": -11.2
+    },
+    "mk_xvazc5tx": {
+      "x": -1444.1,
+      "y": -6873.3,
+      "z": -39.0
+    },
+    "mk_xzcxctx9": {
+      "x": -2771.704,
+      "y": -6905.157,
+      "z": -9.386
+    },
+    "mk_y2gzbz4d": {
+      "x": -3604.9,
+      "y": -6707.0,
+      "z": -9.1
+    },
+    "mk_y37eg978": {
+      "x": -1178.7,
+      "y": -5663.4,
+      "z": -21.5
+    },
+    "mk_y3nrdbyv": {
+      "x": -2575.3,
+      "y": -6807.6,
+      "z": -5.7
+    },
+    "mk_y6q7q840": {
+      "x": -4322.4,
+      "y": -5858.1,
+      "z": -43.5
+    },
+    "mk_yc44j55c": {
+      "x": -2596.62,
+      "y": -7158.15,
+      "z": -55.25
+    },
+    "mk_yfqv8mpx": {
+      "x": -3262.332,
+      "y": -7498.878,
+      "z": -8.943
+    },
+    "mk_yn2xj2qc": {
+      "x": -116.8,
+      "y": 6790.1,
+      "z": -92.5
+    },
+    "mk_yte24t5c": {
+      "x": -1342.5,
+      "y": -6286.7,
+      "z": -39.0
+    },
+    "mk_z0ec2k87": {
+      "x": -2763.538,
+      "y": -6920.351,
+      "z": -10.472
+    },
+    "mk_zg31txpz": {
+      "x": -1471.4,
+      "y": -5976.2,
+      "z": -15.5
+    },
+    "mk_zsbnd5hw": {
+      "x": 2342.1,
+      "y": 2001.6,
+      "z": -7.5
+    },
+    "mk_zw0jp1kt": {
+      "x": -1367.0,
+      "y": -6296.6,
+      "z": -31.6
+    },
+    "mk_zw7te55w": {
+      "x": -2586.706,
+      "y": -6806.949,
+      "z": -5.495
+    },
+    "mk_zwy45d16": {
+      "x": -2577.172,
+      "y": -6811.221,
+      "z": -6.337
+    },
+    "mk_zyfc51e5": {
+      "x": 2435.8,
+      "y": 2079.4,
+      "z": -9.1
+    }
+  },
+  "links": {
+    "mk_cm4m9syy": "mk_t53grv5j",
+    "mk_qaercnm7": "mk_v75qxnyr",
+    "mk_qqscerzt": "mk_t53grv5j",
+    "mk_szgc200q": "mk_t53grv5j"
+  },
+  "styles": {
+    "mk_a9fdzrqf": "0xb0e1c5a9",
+    "mk_aeg7zg3y": "0x40f2f6a3",
+    "mk_ax2jr1dh": "0xcf8a97de",
+    "mk_b7w9vac3": "0x4e590c48",
+    "mk_ba6wshc1": "0x009a853a",
+    "mk_c8k2sv62": "0x4f74a2ed",
+    "mk_cf9d8ppv": "0x01e9f88e",
+    "mk_d70ghbcb": "0x1666a6bd",
+    "mk_dfr5twke": "0x7b5b708d",
+    "mk_dp3yayxz": "0x143ba13f",
+    "mk_f5q76146": "0xa7da339a",
+    "mk_fyxh6pkt": "0x9785a3c7",
+    "mk_gqvw9z5a": "0x1227a854",
+    "mk_gswy213x": "0xadbf8b5b",
+    "mk_j0r3s61y": "0xdd231e2b",
+    "mk_jnzvvz4g": "0xe219f40f",
+    "mk_jr7qfz5m": "0xdd543371",
+    "mk_jwa56mbv": "0x25a44538",
+    "mk_k39b9ame": "0x7ca5fd4f",
+    "mk_kqje8eqd": "0x05fc04c0",
+    "mk_kzzhzp6t": "0x308755cc",
+    "mk_mhqfaqm6": "0xfbb8f162",
+    "mk_n5sej35f": "0x410b7ade",
+    "mk_n9gyy66f": "0x981caa2b",
+    "mk_ps46ascn": "0xddc7ab2b",
+    "mk_pzpetqse": "0x79ac573f",
+    "mk_q6dmwvj3": "0xe1d23d95",
+    "mk_q9pj3stf": "0xee0755ff",
+    "mk_r0z17xpv": "0x0b71fac8",
+    "mk_r9bfzdaq": "0xd4281d0b",
+    "mk_rf61yvb2": "0x75e0e07e",
+    "mk_sqkbzpk1": "0xb3c1eb86",
+    "mk_t2r5710f": "0x7810e8e8",
+    "mk_tjcm9y4c": "0x32b6de35",
+    "mk_vafxakpr": "0x33fbe1e7",
+    "mk_w74rk2fn": "0x8a720ed6",
+    "mk_wm53acgx": "0xa133c66a",
+    "mk_x4mbv6gv": "0xde373129",
+    "mk_x6hk58yj": "0x1b29ab11",
+    "mk_xj62wpyt": "0xf9a7d734",
+    "mk_y34yn47q": "0x11378613",
+    "mk_ybcfnets": "0xf288d4ad",
+    "mk_ybsxs94n": "0x2f5562af",
+    "mk_yt8z1m8b": "0x5e1fabd5",
+    "mk_z484wv7v": "0x5d7eb3c4"
+  },
+  "variants": {
+    "mk_a07xps8k": "0xd6856f41",
+    "mk_a0hjcq7c": "0x0a9f3c6b",
+    "mk_awy8p139": "0xd127a8df",
+    "mk_betmc8zz": "0x0dcc553c",
+    "mk_bm7fx2ed": "0x71ce2f14",
+    "mk_brvvypd2": "0x64572c77",
+    "mk_bsw04p7h": "0x62dd0d81",
+    "mk_byp4t9vd": "0x5f754aa1",
+    "mk_c070819n": "0x0d6f81ae",
+    "mk_c85cfvk0": "0xf71dd6de",
+    "mk_cy1q2gjh": "0x73196453",
+    "mk_cy6jwwy1": "0xf1652289",
+    "mk_d0r90pjr": "0x95587c52",
+    "mk_d27j5174": "0x6267136c",
+    "mk_ds14a55x": "0x5e50e4e2",
+    "mk_e0xnv7m8": "0xfc3c459d",
+    "mk_e1ry8n0n": "0x70c4d65d",
+    "mk_ea0db5wa": "0x1cdb2cbb",
+    "mk_ep1db1sv": "0xb45b016e",
+    "mk_ews8n6jx": "0xe0fb4976",
+    "mk_f1spyzye": "0x24708d4a",
+    "mk_f7nwc7bp": "0x60daf863",
+    "mk_ff1emc54": "0x7334a196",
+    "mk_fk7w3z7s": "0xe6e3a4e2",
+    "mk_fqe7swm3": "0xe96513dc",
+    "mk_fw97178r": "0x0369e5c7",
+    "mk_fzxhsbxt": "0x2f1c94e7",
+    "mk_g01aee74": "0x20f85842",
+    "mk_gax7gtcn": "0xf823d5f4",
+    "mk_gaykfk3t": "0x026f10c5",
+    "mk_gnjvmn3a": "0xd7979f08",
+    "mk_gvqqvzhy": "0x97e22c2f",
+    "mk_gwnkcz4v": "0x0bfab262",
+    "mk_gwxeszcv": "0x9c1bf672",
+    "mk_h4myvnh5": "0x0cb1ac53",
+    "mk_h6zs36w9": "0xfe7650ac",
+    "mk_hkwb1nkc": "0x9f65abb0",
+    "mk_hmg5chs5": "0x9d587f85",
+    "mk_hpw0kvs5": "0xb1ac303b",
+    "mk_hpyee7zt": "0xc8db537a",
+    "mk_hv91fcyr": "0x6980d289",
+    "mk_hx8p7wx5": "0x2734929a",
+    "mk_jb0dyc44": "0x4cd636ac",
+    "mk_jh6pje57": "0x50f88a6e",
+    "mk_jmk1b3az": "0x017f9fed",
+    "mk_jr10pxbe": "0xe7a27cdf",
+    "mk_jy3y21xy": "0xec552a26",
+    "mk_jzy85mmt": "0x2d4b3165",
+    "mk_k6ge713r": "0x8af6ecb7",
+    "mk_k7324xqg": "0x3761eb13",
+    "mk_kqzfqmrn": "0xe467d276",
+    "mk_kv7xxypg": "0xd6587a06",
+    "mk_m49m49eq": "0xdb02c2bc",
+    "mk_mbc9nnp7": "0x9da186b7",
+    "mk_mhprvqj1": "0xe60b1c1f",
+    "mk_mj4zxz5t": "0x811509a3",
+    "mk_mq1x0sne": "0xc40f3ec4",
+    "mk_mq4dpxyy": "0xcfe4614a",
+    "mk_mr2y343t": "0xda248785",
+    "mk_n0y1cgyv": "0xf7d3f9b2",
+    "mk_n5zg7f5t": "0xfa45f3cf",
+    "mk_ndx69jb0": "0xe4e24e72",
+    "mk_nfesqbqq": "0x2c65966e",
+    "mk_nmq9rjfd": "0x6ff3db61",
+    "mk_nnmjype0": "0xa634a68b",
+    "mk_nx64bbcd": "0x11a1b24a",
+    "mk_p0v6c17c": "0xb042ca80",
+    "mk_p5pvfp2r": "0xdd6a1fb3",
+    "mk_pbx39ryd": "0x83c4ecc5",
+    "mk_pd1dkb6n": "0xdbcadd80",
+    "mk_pmwyj72b": "0xc487db86",
+    "mk_pr3j354w": "0xf80bfc1e",
+    "mk_prje82xk": "0xffb3151d",
+    "mk_q0w6sggy": "0x6dbbea37",
+    "mk_q78tbc1h": "0x21c5830f",
+    "mk_qwfbeghm": "0x520e3438",
+    "mk_r1dt9yca": "0x8be3aa44",
+    "mk_rghtf61n": "0x8d73e454",
+    "mk_rh9bs8dy": "0x64c5a615",
+    "mk_rhdf3xmc": "0xec0bdc6a",
+    "mk_rrp19pvq": "0x02679e44",
+    "mk_rva44vhd": "0x0616263a",
+    "mk_s5yqt90x": "0xe2d331af",
+    "mk_sbbn5bjw": "0x879291fc",
+    "mk_shxhe8e6": "0x1eac0ce3",
+    "mk_sq1t10f4": "0x38065d83",
+    "mk_sq6aabwa": "0x00e292b5",
+    "mk_sr0gp1b4": "0x4e1ccd51",
+    "mk_ssgfm068": "0x4b9fc780",
+    "mk_t24bfvnt": "0x4b76ed28",
+    "mk_t53grv5j": "0x9ba43839",
+    "mk_t66jf6jt": "0xa9d4522f",
+    "mk_tanpy15c": "0x79e5735b",
+    "mk_tc8cprb7": "0xf2abae5d",
+    "mk_tmzpz42m": "0x555e2464",
+    "mk_tn6hfg75": "0xd1f59b29",
+    "mk_tvyxzrvb": "0xdae3171d",
+    "mk_tz7b3jnm": "0x619a96e0",
+    "mk_tzbcb9gq": "0x80cdcb78",
+    "mk_v67ss9dv": "0x4c727943",
+    "mk_v75qxnyr": "0x50b817d4",
+    "mk_vbz4ctwd": "0x9d09b5d0",
+    "mk_vyafn6g4": "0x5a297b68",
+    "mk_vzgyjmbx": "0xd93f5080",
+    "mk_w3ca1y5a": "0xa8151ff9",
+    "mk_wdyphd53": "0x6856d78e",
+    "mk_wgt5g2hs": "0x0094be96",
+    "mk_wjg5410w": "0x0eb9aede",
+    "mk_wpkwvwm5": "0x7ac01354",
+    "mk_x2cx7maq": "0xab657cd9",
+    "mk_x9c23wc3": "0x56d31b70",
+    "mk_xcwvg8p3": "0xe2e00556",
+    "mk_xh28a5nc": "0x6e8770ba",
+    "mk_y3x6egf3": "0x1fff4d15",
+    "mk_yssnccwk": "0x3a6bbcfc",
+    "mk_z8p40kbe": "0x53371ed1",
+    "mk_z9679y2y": "0x639ca278",
+    "mk_z9s422f4": "0x4024a027",
+    "mk_zec3d7j7": "0x51d3a2e9",
+    "mk_zkgdhze2": "0x1d0118bb",
+    "mk_znmp2fet": "0x95ce7b6c",
+    "mk_zqe7yrc9": "0x92ac39dc",
+    "mk_zta77jsx": "0xa0bb0fa6"
+  },
+  "weapon_discovery": {
+    "g-autorifle_assault_default": "0x5dd5e66d",
+    "g-autorifle_assault_short": "0x01b42dd9",
+    "g-autorifle_battle_default": "0xd20c3144",
+    "g-autorifle_bullpup_default": "0x1cdd313e",
+    "g-autorifle_carbine_default": "0x298d4e30",
+    "g-autorifle_special_default": "0xb371b958",
+    "g-heavy_combatmg_default": "0xd1882243",
+    "g-heavy_gpmg_default": "0xf2fb85f4",
+    "g-launched_compactgl_default": "0x9a605b86",
+    "g-launched_grenade_default": "0x7115d13a",
+    "g-launched_rpg_default": "0x1fef3cbd",
+    "g-launched_speargun_default": "0x9c7767fe",
+    "g-melee_bat_default": "0x29e48687",
+    "g-melee_bat_metal": "0xa856495a",
+    "g-melee_baton_default": "0x304358ed",
+    "g-melee_crowbar_01a": "0xd39bacd9",
+    "g-melee_knife_default": "0x6b992eee",
+    "g-melee_knife_diver": "0xec26da4a",
+    "g-melee_knife_edc": "0xbb98e9a9",
+    "g-melee_knife_fixed": "0x8d6185fc",
+    "g-melee_knuckle_default": "0xe9578d10",
+    "g-melee_machete_default": "0xed6e6008",
+    "g-melee_poolcue_default": "0x25dcbacc",
+    "g-melee_sledgehammer_01a": "0x027df103",
+    "g-pistol_civilian_default": "0xa0f6d6a7",
+    "g-pistol_fiftycal_default": "0x29eb8ae0",
+    "g-pistol_military_burst": "0xb46f4efe",
+    "g-pistol_military_default": "0x362c337e",
+    "g-pistol_polymer_auto": "0x58a6daa2",
+    "g-pistol_polymer_default": "0x5875b5dc",
+    "g-pistol_service_default": "0x63701876",
+    "g-pistol_tactical_default": "0x9fcad864",
+    "g-revolver_civilian_default": "0xb0942fb7",
+    "g-revolver_compact_default": "0x40c2bfb8",
+    "g-revolver_heavy_default": "0xa96d4140",
+    "g-revolver_long_default": "0x796a1f2a",
+    "g-revolver_magnum_default": "0x63900e61",
+    "g-shotgun_assault_default": "0x8a47693c",
+    "g-shotgun_auto_default": "0x62315124",
+    "g-shotgun_combat_default": "0xa4c51aae",
+    "g-shotgun_double_default": "0x6ee185ac",
+    "g-shotgun_double_short": "0xdd26fa33",
+    "g-shotgun_pumpaction_default": "0xf238661c",
+    "g-shotgun_pumpaction_short": "0x73c0e6bd",
+    "g-shotgun_sbs_default": "0x3a7f4de1",
+    "g-shotgun_sbs_short": "0xf6a49c8c",
+    "g-shotgun_semiauto_default": "0x2e40179c",
+    "g-shotgun_semiauto_short": "0x218cbd7d",
+    "g-smg_assault_default": "0x78f78bad",
+    "g-smg_combatpdw_default": "0x42a2194a",
+    "g-smg_compact_default": "0x9b877501",
+    "g-smg_compact_short": "0xedda1bf8",
+    "g-smg_heavy_default": "0x5ea6e528",
+    "g-smg_machine_default": "0x817f229b",
+    "g-smg_micro_default": "0x241c85a2",
+    "g-smg_tactical_default": "0x3b209582",
+    "g-sniper_country_default": "0x13a8dc79",
+    "g-sniper_heavy_default": "0xf6f083a9",
+    "g-sniper_hunter_adv": "0xc4e9d4ed",
+    "g-sniper_hunter_default": "0x3db03763",
+    "g-sniper_service_default": "0x2f824957",
+    "g-special_flaregun_default": "0xcecd88ab",
+    "g-special_stungun_default": "0xf591e1d5",
+    "g-tacrifle_carbine_default": "0xe685e32f",
+    "g-tacrifle_hunting_default": "0x77080f3e",
+    "g-tacrifle_marksman_adv": "0xcf339c0d",
+    "g-tacrifle_marksman_default": "0xacbf3e81",
+    "g-tacrifle_sporting_default": "0x5694b416",
+    "g-thrown_bomb_default": "0x25eae03c",
+    "g-thrown_flashbang_default": "0x82ace2d4",
+    "g-thrown_grenade_default": "0xc24e18bf",
+    "g-thrown_molotov_default": "0x517ab3f0"
+  },
+  "weapon_names": {
+    "g-autorifle_assault_default": "Kozlov KZ-59",
+    "g-autorifle_assault_short": "Kozlov Hind",
+    "g-autorifle_battle_default": "AdB FRA",
+    "g-autorifle_bullpup_default": "Hillinger Heathen",
+    "g-autorifle_carbine_default": "Duke 556",
+    "g-autorifle_special_default": "Vom Feuer VF-G1",
+    "g-heavy_combatmg_default": "AdB M350",
+    "g-heavy_gpmg_default": "Goodwin LMG 6",
+    "g-launched_compactgl_default": "Hillinger Boomer",
+    "g-launched_grenade_default": "Deever Tech GLR40",
+    "g-launched_rpg_default": "Hauners H-AT",
+    "g-launched_speargun_default": "Arras Bullhead",
+    "g-melee_bat_default": "Baseball Bat",
+    "g-melee_bat_metal": "Aluminum Bat",
+    "g-melee_baton_default": "Baton",
+    "g-melee_crowbar_01a": "Crowbar",
+    "g-melee_knife_default": "Hunting Knife",
+    "g-melee_knife_diver": "Diving Knife",
+    "g-melee_knife_edc": "EDC Knife",
+    "g-melee_knife_fixed": "Bushcraft Knife",
+    "g-melee_knuckle_default": "Brass Knuckles",
+    "g-melee_machete_default": "Machete",
+    "g-melee_poolcue_default": "Pool Cue",
+    "g-melee_sledgehammer_01a": "Sledgehammer",
+    "g-pistol_civilian_default": "Scorpio Nipper .38",
+    "g-pistol_fiftycal_default": "Fairview Kalinga .50",
+    "g-pistol_military_burst": "Girardi ES18",
+    "g-pistol_military_default": "Girardi ES9",
+    "g-pistol_polymer_auto": "Klose K17 MCD",
+    "g-pistol_polymer_default": "Klose K17",
+    "g-pistol_service_default": "Duke 1922",
+    "g-pistol_tactical_default": "Schlamm DRX",
+    "g-revolver_civilian_default": "Hawk & Little .38",
+    "g-revolver_compact_default": "Wortham WCR1",
+    "g-revolver_heavy_default": "Scorpio Akulus",
+    "g-revolver_long_default": "Hawk & Little Morgan",
+    "g-revolver_magnum_default": "Duke Mustang .357",
+    "g-shotgun_assault_default": "Goodwin Comshot 12",
+    "g-shotgun_auto_default": "Kozlov KVGA-12",
+    "g-shotgun_combat_default": "Girardi Super400",
+    "g-shotgun_double_default": "Mason & Keen Longshot",
+    "g-shotgun_double_short": "Mason & Keen Shortstraw",
+    "g-shotgun_pumpaction_default": "Fortune & Son Moreland 850",
+    "g-shotgun_pumpaction_short": "Fortune & Son Gorse 425",
+    "g-shotgun_sbs_default": "Shrewsbury Drifter",
+    "g-shotgun_sbs_short": "Shrewsbury Hobo",
+    "g-shotgun_semiauto_default": "Girardi AZ1200",
+    "g-shotgun_semiauto_short": "Girardi Verro",
+    "g-smg_assault_default": "AdB PD-90",
+    "g-smg_combatpdw_default": "Schlamm DW-9",
+    "g-smg_compact_default": "Vom Feuer VF5",
+    "g-smg_compact_short": "Vom Feuer VF5C",
+    "g-smg_heavy_default": "BZI Vatra",
+    "g-smg_machine_default": "Zhang Wu Type 9",
+    "g-smg_micro_default": "Wortham W-10",
+    "g-smg_tactical_default": "Deever Tech DSG",
+    "g-sniper_country_default": "Fortune & Son Laird 350",
+    "g-sniper_heavy_default": "Fairview FF-50",
+    "g-sniper_hunter_adv": "Shrewsbury SMS-01",
+    "g-sniper_hunter_default": "Shrewsbury SM-69",
+    "g-sniper_service_default": "Fairview FF-SR",
+    "g-special_flaregun_default": "Arras Flasher",
+    "g-special_stungun_default": "Coil Shocker",
+    "g-tacrifle_carbine_default": "Hawk & Little Mediator",
+    "g-tacrifle_hunting_default": "Wortham W-14",
+    "g-tacrifle_marksman_adv": "Hillinger M306 TMR",
+    "g-tacrifle_marksman_default": "Hillinger M306",
+    "g-tacrifle_sporting_default": "Wortham W-22",
+    "g-thrown_bomb_default": "Sticky Bomb",
+    "g-thrown_flashbang_default": "Flash Grenade",
+    "g-thrown_grenade_default": "Frag Grenade",
+    "g-thrown_molotov_default": "Molotov"
+  }
+}
